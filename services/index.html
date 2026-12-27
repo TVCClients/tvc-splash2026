@@ -1,360 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Technology Services | TVC Consulting</title>
-    <meta name="description" content="Owner-led technology consulting for AI readiness, Microsoft 365, Business Central QA, Azure cost control, workflow automation, computer hardware, and on-premises AI infrastructure.">
-    <meta name="robots" content="index,follow">
-    <link rel="canonical" href="https://tvcconsulting.com/services/">
-    <meta property="og:title" content="Practical Technology Services | TVC Consulting">
-    <meta property="og:description" content="AI, cloud, business systems, and hardware services for established small and midsize businesses.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://tvcconsulting.com/services/">
-    <style>
-        :root {
-            --ink: #10223d;
-            --ink-soft: #455b76;
-            --blue: #175cd3;
-            --blue-dark: #0b3c91;
-            --cyan: #1db9d2;
-            --lime: #c7f268;
-            --paper: #ffffff;
-            --wash: #f3f7fb;
-            --line: #d9e3ee;
-            --max: 1160px;
-            --shadow: 0 22px 60px rgba(23, 62, 111, .13);
-        }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seattle IT Services | Microsoft 365, Azure &amp; AI | TVC Consulting</title>
+<meta name="description" content="Get ongoing IT support or bring in a Microsoft specialist for Microsoft 365 security, Azure migrations, SQL Server, business software and AI automation in Seattle.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://tvcconsulting.com/services/">
+<meta property="og:title" content="IT services for Seattle businesses | TVC Consulting">
+<meta property="og:description" content="From everyday IT support to Microsoft 365 security, Azure migrations, business software and AI agents. Work directly with Mike Kneip.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tvcconsulting.com/services/">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09182e;color:white;font:17px/1.6 system-ui,sans-serif;--mint:#65e5cd;--line:#ffffff30}
+.wrap{width:min(1160px,89%);margin:auto}
+a{color:inherit;text-underline-offset:5px}a:hover{color:var(--mint)}
+header,.row,nav,.actions,.proof{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+header,.row,.proof{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+header a,.actions a{text-decoration:none;font-size:15px;font-weight:600}
+.logo{font-size:22px;letter-spacing:-.8px;font-weight:500}
+.logo b{color:var(--mint);font-size:26px;letter-spacing:-1px}
+.call,.button{display:inline-block;border:1px solid #7390a7;padding:9px 18px;border-radius:8px}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.sky{position:absolute;bottom:0;height:100%;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+.intro{width:55%}
+small{display:block;color:var(--mint);font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:2px}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.045em}
+h1{font-size:clamp(32px,4.35vw,58px);margin:22px 0 26px;font-weight:680}
+em{font-style:normal;color:var(--mint)}
+p{color:#c1d2e5;margin:14px 0}
+.intro p{max-width:485px;font-size:clamp(17px,1.4vw,20px);width:88%}
+.actions{margin-top:32px;gap:20px}
+.button{background:var(--mint);color:#081d30;border:0;padding:14px 23px}
+.button:hover{color:#081d30;background:#9bffea}
+.proof{padding:23px 0;border-top:1px solid var(--line);font-size:15px;font-weight:600}
+.proof span:before{content:'✓';color:var(--mint);margin-right:10px}
+.light{background:#f4f8fb;color:#102643}
+.light small,.light a,.light a:hover{color:#006e68}
+.light p{color:#415671}
+h2{font-size:clamp(34px,3.6vw,52px);margin:15px 0 40px}
+h3{font-size:25px;letter-spacing:-.03em}
+footer a{color:var(--mint)}footer{padding:70px 0;background:#102643}footer h2{margin-bottom:20px}footer p{max-width:610px}
+address{border-top:1px solid var(--line);margin-top:40px;padding-top:25px;font-size:14px;font-style:normal;color:#c1d2e5}
+@media(max-width:1000px){.intro p{width:94%}.proof{gap:12px;font-size:14px}}
+@media(max-width:760px){
+.intro{width:100%}.intro p{width:auto}.sky{position:relative;display:block;height:auto}
+footer{padding:46px 0}small{font-size:11px;letter-spacing:1.5px}
+header{padding:14px 0;gap:6px}nav{gap:12px}nav a:not(.call){display:none}.call{padding:7px 11px;font-size:13px}
+.logo,.logo b{font-size:19px}
+h1{font-size:clamp(27px,8.6vw,54px);margin:14px 0 18px}
+.actions{margin-top:22px;gap:16px}.button{padding:12px 16px}
+.proof{display:grid;gap:6px;padding:18px 0}
+}
 
-        * { box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body {
-            margin: 0;
-            color: var(--ink);
-            background: var(--paper);
-            font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            line-height: 1.55;
-            -webkit-font-smoothing: antialiased;
-        }
-        a { color: inherit; }
-        .container { width: min(calc(100% - 2.5rem), var(--max)); margin-inline: auto; }
-        .skip-link { position: fixed; top: -5rem; left: 1rem; z-index: 100; padding: .7rem 1rem; background: var(--ink); color: white; }
-        .skip-link:focus { top: 1rem; }
-        .eyebrow { color: var(--blue); font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-        h1, h2, h3 { margin: 0; line-height: 1.08; letter-spacing: -.035em; }
-        h1 { max-width: 930px; font-size: clamp(2.75rem, 6.2vw, 5.25rem); }
-        h2 { max-width: 790px; font-size: clamp(2rem, 4vw, 3.35rem); }
-        h3 { font-size: 1.2rem; }
-        p { margin: 0; }
-        section { padding: clamp(4.5rem, 9vw, 7.5rem) 0; }
-
-        header {
-            position: sticky;
-            top: 0;
-            z-index: 20;
-            border-bottom: 1px solid rgba(217, 227, 238, .8);
-            background: rgba(255, 255, 255, .92);
-            backdrop-filter: blur(16px);
-        }
-        .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; }
-        .brand { color: var(--ink); font-weight: 850; text-decoration: none; letter-spacing: -.025em; }
-        .brand small { display: block; color: var(--ink-soft); font-size: .66rem; font-weight: 650; letter-spacing: .04em; }
-        .nav-links { display: flex; align-items: center; gap: 1.15rem; font-size: .82rem; font-weight: 750; }
-        .nav-links a { color: var(--ink-soft); text-decoration: none; }
-        .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--blue); }
-        .nav-links .nav-cta { padding: .65rem .95rem; border-radius: 8px; color: white; background: var(--blue); }
-        a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
-
-        .hero {
-            position: relative;
-            overflow: hidden;
-            padding: clamp(5rem, 10vw, 8.5rem) 0 3.5rem;
-            background: linear-gradient(115deg, rgba(243,247,251,.98) 0 60%, rgba(236,249,251,.94) 60%);
-        }
-        .hero::after {
-            content: "";
-            position: absolute;
-            width: 32rem;
-            height: 32rem;
-            right: -12rem;
-            top: -16rem;
-            border: 6rem solid rgba(29, 185, 210, .09);
-            border-radius: 50%;
-        }
-        .hero-content { position: relative; z-index: 1; }
-        .hero h1 { margin: 1.1rem 0 1.45rem; }
-        .hero h1 span { color: var(--blue); }
-        .lede { max-width: 760px; color: var(--ink-soft); font-size: clamp(1.08rem, 2vw, 1.3rem); }
-        .actions { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 2rem; align-items: center; }
-        .button {
-            display: inline-flex;
-            min-height: 52px;
-            align-items: center;
-            justify-content: center;
-            gap: .55rem;
-            padding: .8rem 1.2rem;
-            border: 1px solid var(--blue);
-            border-radius: 8px;
-            color: white;
-            background: var(--blue);
-            font-weight: 800;
-            text-decoration: none;
-            box-shadow: 0 12px 30px rgba(23,92,211,.18);
-            transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
-        }
-        .button:hover { transform: translateY(-2px); background: var(--blue-dark); box-shadow: 0 17px 35px rgba(23,92,211,.24); }
-        .button.secondary { color: var(--blue); background: transparent; box-shadow: none; }
-        .button.secondary:hover { color: white; background: var(--blue); }
-        .microcopy { margin-top: .85rem; color: #667991; font-size: .8rem; }
-
-        .proof-strip { margin-top: 3.5rem; display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 12px; background: white; box-shadow: 0 12px 34px rgba(24,57,92,.07); }
-        .proof-item { padding: 1rem 1.2rem; border-right: 1px solid var(--line); }
-        .proof-item:last-child { border-right: 0; }
-        .proof-item strong { display: block; font-size: .85rem; }
-        .proof-item span { color: var(--ink-soft); font-size: .73rem; }
-
-        .section-head { display: grid; grid-template-columns: .85fr 1.15fr; gap: 3rem; align-items: end; margin-bottom: 3rem; }
-        .section-head h2 { margin-top: .9rem; }
-        .section-head p { max-width: 650px; color: var(--ink-soft); }
-        .service-index { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-        .service-index a { min-height: 190px; padding: 1.5rem; border: 1px solid var(--line); border-radius: 12px; background: white; text-decoration: none; box-shadow: 0 10px 28px rgba(24,57,92,.05); transition: transform .18s ease, border-color .18s ease; }
-        .service-index a:hover { transform: translateY(-3px); border-color: var(--blue); }
-        .service-number { display: grid; place-items: center; width: 36px; height: 36px; margin-bottom: 1.35rem; border-radius: 8px; color: var(--blue); background: #edf4ff; font-size: .78rem; font-weight: 850; }
-        .service-index p { margin-top: .65rem; color: var(--ink-soft); font-size: .87rem; }
-
-        .offers { padding-top: 1rem; }
-        .offer { padding: clamp(3.5rem, 7vw, 5.5rem) 0; border-top: 1px solid var(--line); }
-        .offer:nth-child(even) { background: var(--wash); }
-        .offer-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2.5rem, 7vw, 6rem); align-items: start; }
-        .offer h2 { margin: .8rem 0 1rem; font-size: clamp(1.9rem, 3.5vw, 3rem); }
-        .offer-copy > p { max-width: 660px; color: var(--ink-soft); font-size: 1rem; }
-        .offer-copy .actions { margin-top: 1.5rem; }
-        .deliverables { padding: 1.5rem; border: 1px solid var(--line); border-radius: 12px; background: white; box-shadow: var(--shadow); }
-        .deliverables h3 { margin-bottom: 1rem; }
-        .deliverables ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .72rem; }
-        .deliverables li { display: flex; gap: .65rem; color: var(--ink-soft); font-size: .88rem; }
-        .deliverables li::before { content: "+"; color: var(--blue); font-weight: 900; }
-
-        .process-section { color: white; background: var(--blue-dark); }
-        .process-section .eyebrow { color: var(--lime); }
-        .process-section .section-head p { color: #c6d5ea; }
-        .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-        .process { padding: 1.6rem; border: 1px solid rgba(255,255,255,.16); border-radius: 10px; background: rgba(255,255,255,.055); }
-        .process small { display: block; margin-bottom: 1.7rem; color: var(--lime); font-weight: 850; letter-spacing: .1em; }
-        .process p { margin-top: .65rem; color: #c6d5ea; font-size: .88rem; }
-
-        .fit-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
-        .fit { padding: 1.45rem; border: 1px solid var(--line); border-radius: 10px; }
-        .fit strong { display: block; margin-bottom: .4rem; }
-        .fit p { color: var(--ink-soft); font-size: .87rem; }
-
-        .cta-section { padding-top: 2rem; }
-        .cta { position: relative; overflow: hidden; padding: clamp(2.2rem, 6vw, 5rem); border-radius: 16px; color: white; background: linear-gradient(120deg, var(--blue) 0%, #0b479e 100%); }
-        .cta::after { content: ""; position: absolute; right: -7rem; bottom: -11rem; width: 25rem; height: 25rem; border: 4.5rem solid rgba(255,255,255,.07); border-radius: 50%; }
-        .cta > * { position: relative; z-index: 1; }
-        .cta .eyebrow { color: var(--lime); }
-        .cta h2 { margin: .9rem 0 1rem; }
-        .cta p { max-width: 680px; color: #dae7fa; }
-        .cta .button { margin-top: 1.7rem; border-color: var(--lime); color: var(--ink); background: var(--lime); box-shadow: none; }
-        .cta .button:hover { background: white; }
-
-        footer { margin-top: 5rem; padding: 2.2rem 0; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: .78rem; }
-        .footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-
-        @media (max-width: 900px) {
-            .section-head, .offer-grid { grid-template-columns: 1fr; }
-            .service-index { grid-template-columns: 1fr 1fr; }
-        }
-        @media (max-width: 700px) {
-            .container { width: min(calc(100% - 1.4rem), var(--max)); }
-            .nav { align-items: flex-start; padding: .85rem 0; }
-            .nav-links { justify-content: flex-end; flex-wrap: wrap; gap: .65rem .9rem; }
-            .nav-links a:not(.nav-cta) { display: none; }
-            .hero { padding-top: 4rem; }
-            .actions, .button { width: 100%; }
-            .proof-strip, .service-index, .process-grid, .fit-grid { grid-template-columns: 1fr; }
-            .proof-item { border-right: 0; border-bottom: 1px solid var(--line); }
-            .proof-item:last-child { border-bottom: 0; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            *, *::before, *::after { transition: none !important; }
-        }
-    </style>
+/* Services */
+:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.skip{position:fixed;top:10px;left:10px;z-index:2;transform:translateY(-160%);padding:10px 16px;background:white;color:#102643}
+.skip:focus{transform:none}
+header [aria-current]{color:var(--mint)}
+.intro{padding:clamp(44px,5vw,72px) 0}
+.intro p{max-width:525px}
+.sky{width:auto;aspect-ratio:4/3;max-width:59%;right:max(0px,50% - 850px)}
+@media(min-width:1701px){.sky{mask-image:linear-gradient(90deg,transparent,#000 38%,#000 86%,transparent)}}
+@media(min-width:761px) and (max-width:900px){
+header,header nav{gap:16px}
+header .call{padding:9px 12px}
+.proof{display:grid;grid-template-columns:1fr 1.55fr 1.15fr;align-items:start}
+.proof span{padding-left:20px;text-indent:-20px}
+}
+@media(min-width:761px) and (max-width:820px){header nav a[href="/#work"]{display:none}}
+.directory{display:grid;grid-template-columns:minmax(262px,27%) minmax(0,1fr);gap:8%;align-items:start;padding:64px 0 74px}
+.rail{position:sticky;top:36px}
+#service-list{display:block;scroll-margin-top:28px}
+.direct{border-top:1px solid #c8d7e0;margin:20px 14px 0;padding-top:18px;font-size:15px}
+.direct a{font-weight:650}
+#service-list small{margin:0 0 16px 14px}
+#service-list a{display:flex;align-items:center;gap:12px;min-height:54px;padding:12px 14px;text-decoration:none;color:#233e56;font-weight:600;font-size:16px;line-height:1.35;border-radius:7px}
+#service-list svg{width:23px;height:23px;flex:none;stroke:#00766c;fill:none;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}
+#service-list a:hover,#service-list a[aria-current]{background:#d9f3ed;color:#005d55}
+#service-list a:after{content:"→";color:#006e68;margin-left:auto;opacity:0}
+#service-list a[aria-current]:after,#service-list a:hover:after{opacity:1}
+.offers section{padding:50px 0;border-top:1px solid #bdcfda;scroll-margin-top:0}
+.offers section:first-child{padding-top:0;border:none;scroll-margin-top:40px}
+.offers section:last-child{padding-bottom:0}
+.offers h2{font-size:clamp(32px,3vw,42px);margin:0 0 16px}
+.lead{font-size:clamp(18px,1.4vw,20px);line-height:1.55;max-width:66ch}
+.offers .lead{color:#243e58}
+.offers h3{font-size:19px;line-height:1.3;letter-spacing:-.02em;margin:23px 0 5px;scroll-margin-top:32px}
+.offers p{margin:0;max-width:70ch}
+.offers a{font-size:16px;font-weight:650;text-decoration-thickness:1px}
+.offers a:hover{text-decoration-thickness:2px}
+.offers .result{border-left:3px solid #008477;background:#e4f3f2;padding:15px 20px;margin:24px 0;color:#183e4b;font-size:16px}
+.links{margin-top:24px;display:flex;gap:16px;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+.links .back{display:none}
+@media(max-width:1050px){
+.directory{gap:5%}
+#service-list a{font-size:15px;gap:9px;padding:11px}
+.sky{width:65%;max-width:65%;right:-6%;mask-image:linear-gradient(90deg,transparent 4%,#000 38%)}
+}
+@media(max-height:550px){.rail{position:static}.links .back{display:inline-block}}
+@media(max-width:850px){
+.rail{position:static}.direct{display:none}
+.directory{display:block;padding:36px 0 50px}
+#service-list{display:grid;position:static;grid-template-columns:repeat(2,1fr);gap:0 20px;margin-bottom:36px}
+#service-list small{grid-column:1/-1;margin:0 0 12px}
+#service-list a{padding:12px 0;border-bottom:1px solid #c8d7e0;border-radius:0;font-size:16px}
+#service-list a:after{content:'↓';opacity:1}
+#service-list a[aria-current]{background:none;color:#233e56}
+.links .back{display:inline-block;font-size:14px;min-height:32px}
+.offers section{padding:35px 0}
+}
+@media(max-width:760px){
+.intro{padding:36px 0 0}
+.intro p{max-width:100%}
+.sky{width:100%;right:auto;margin:-7% auto 0;max-width:600px;mask-image:linear-gradient(transparent,#000 27%),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}
+}
+@media(max-width:600px){
+#service-list{grid-template-columns:1fr}
+#service-list a{min-height:48px;gap:14px}
+.actions{gap:16px}
+.offers .result{padding:14px 16px}
+.offers h2{font-size:30px}
+.sky{mask-image:linear-gradient(transparent,#000 27%)}
+}
+@media(max-width:360px){.intro .actions{gap:12px}.intro .actions a{font-size:14px}.button{padding:12px}}
+</style>
 </head>
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header>
-        <div class="container nav">
-            <a class="brand" href="/">TVC Consulting<small>Practical technology for working businesses</small></a>
-            <nav class="nav-links" aria-label="Primary navigation">
-                <a href="/">Home</a>
-                <a href="/services/" aria-current="page">Services</a>
-                <a href="/computer-hardware/">Hardware</a>
-                <a class="nav-cta" href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%27m%20considering%20a%20new%20technology%20project%20for%20my%20company%20and%20would%20like%20to%20schedule%20a%2020-minute%20Teams%20conversation." target="_blank" rel="noopener noreferrer">New project</a>
-            </nav>
-        </div>
-    </header>
-
-    <main id="main">
-        <section class="hero">
-            <div class="container hero-content">
-                <span class="eyebrow">TVC Consulting services for 2026</span>
-                <h1>Progress across AI, cloud, business systems, and <span>hardware.</span></h1>
-                <p class="lede">TVC helps established small and midsize businesses make important technology decisions, implement the right solution, and keep it working. Every engagement is owner-led, technically grounded, and tied to an operating result.</p>
-                <div class="actions">
-                    <a class="button" href="#service-list">Explore services <span aria-hidden="true">&darr;</span></a>
-                    <a class="button secondary" href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%27m%20considering%20a%20new%20technology%20project%20for%20my%20company%20and%20would%20like%20to%20schedule%20a%2020-minute%20Teams%20conversation." target="_blank" rel="noopener noreferrer">Discuss a New Project in Teams</a>
-                </div>
-                <p class="microcopy">No sales layer. Work directly with Mike Kneip from the first conversation through delivery.</p>
-
-                <div class="proof-strip" aria-label="TVC service principles">
-                    <div class="proof-item"><strong>25+ years</strong><span>Hands-on technology consulting</span></div>
-                    <div class="proof-item"><strong>Owner-led</strong><span>Senior accountability throughout</span></div>
-                    <div class="proof-item"><strong>Practical AI</strong><span>Useful outcomes with clear controls</span></div>
-                    <div class="proof-item"><strong>Seattle-based</strong><span>Remote, Teams, and on-site delivery</span></div>
-                </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+    <a class="logo" href="/"><b>TVC</b> Consulting</a>
+    <nav aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/services/" aria-current="page">Services</a>
+        <a href="/#work">Recent work</a>
+        <a href="/computer-hardware/">Hardware</a>
+        <a class="call" href="#contact">Talk to Mike →</a>
+    </nav>
+</header>
+<main id="main">
+<section class="hero">
+    <div class="wrap"><div class="intro">
+        <small>Microsoft 365 · Azure · AI</small>
+        <h1>IT services for<br><em>Seattle businesses.</em></h1>
+        <p>We can handle day-to-day IT for your whole company. Already have an IT team? Bring us in for a Microsoft 365 security review, an Azure migration or a custom AI agent.</p>
+        <div class="actions"><a class="button" href="#service-list">See services ↓</a><a href="tel:+12069058639">Call Mike directly →</a></div>
+    </div></div>
+    <svg class="sky" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax meet" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#09182e"/><stop offset=".44" stop-color="#17608a"/><stop offset=".74" stop-color="#ffb48a"/><stop offset="1" stop-color="#264f7a"/></linearGradient>
+<linearGradient id="sound" x2="0" y2="1"><stop stop-color="#33759a"/><stop offset="1" stop-color="#09182e"/></linearGradient>
+<pattern id="lit" width="14" height="30" patternUnits="userSpaceOnUse"><path stroke="#6fb1c8" stroke-width="3" d="M4 5h3m3 0h2M4 12h3m3 7h2M4 26h3"/><path stroke="#ffca90" stroke-width="3" d="M10 12h2M4 19h3"/></pattern>
+</defs>
+<path fill="url(#dusk)" d="M0 0h800v600H0z"/>
+<circle cx="560" cy="288" r="104" fill="#ffbd89"/>
+<g fill="#b5edff"><circle cx="360" cy="98" r="2"/><circle cx="507" cy="130" r="1.5"/><circle cx="702" cy="76" r="1"/><circle cx="174" cy="177" r="2"/><path d="M646 117l1 7 7 1-7 1-1 7-1-7-7-1 7-1Z"/></g>
+<path fill="#6696b2" d="M0 367l146-52 61 9 97-21 48-24 53-12 49-30 23-5 10-9 28-1 15 9 14 1 56 46 30 5 42 24 24-6 104 21v138H0Z"/>
+<path fill="#ffe5cf" d="M345 285l60-18 49-30 23-5 10-9 28-1 15 9 14 1 56 46 30 5 42 24-88-24-52-34 23 30-49-43-29 49 9-36-41 37 20-32-57 38 22-22Z"/>
+<path fill="#275577" d="M0 335l88-31 149 42 87-12 111-29 46 11 82-20 74 30 67-12 96-37v199H0Z"/>
+<path fill="#163952" d="M0 388l117-29 68 22 126-13 146 34 208-56 135 47v89H0Z"/>
+<g fill="#102940"><path d="M260 476V372h26v-20h38v41h32v-60h41v-21h28v67h17v-36h33v-16h22v58h45v-39h38v34h42v-75h29v44h40v-66h26v43h50v-32h33v182Z"/>
+<path fill="url(#lit)" opacity=".55" d="M356 333h34v81h-34zm86 10h26v87h-26zm100 3h32v95h-32zm80-41h24v92h-24z"/></g>
+<g fill="#091b31">
+<path d="M259 450Q310 284 292 199h21q-18 85 33 251h-12q-25-113-31-157-6 44-32 157Z"/><path d="M300 200h6v240h-6zM301 100h3l3 48 6 12h-20l6-12Z"/>
+<path d="M245 180l24-6 11-12h46l11 12 24 6-14 7-8 12-22 6h-28l-22-6-8-12Z"/>
+<path fill="#ffca90" d="M259 182h88l-5 4h-78zm12 12h64l-4 3h-56z"/>
+<path d="M285 256h36v9h-36zM137 480v-68h40v-26h39v39h20v-26h39v32h46v-52h27v48h31v-32h39v17h44v-40h42v55h20V321h10v-15h19v15h9v98h26v-51h38v34h28V269h13v-13h25v13h8v117h27v-46h41v56h32v84Z"/>
+<path fill="url(#lit)" d="M182 390h24v52h-24zm58 12h29v48h-29zm86-19h15v52h-15zm58 16h29v48h-29zm84-22h28v74h-28zm61-52h25v119h-25zm64 48h28v56h-28zm68-98h27v164h-27zm72 69h29v78h-29z"/>
+<path d="M0 459l178-25 61 14 85-9 104 20 117-16 68 8 187-38v81H0Z"/></g>
+<path fill="url(#sound)" d="M0 480h800v120H0Z"/>
+<path stroke="#79d9ec" opacity=".55" stroke-width="2" d="M192 498h120m10 0h114m20 12h204m19-16h121M251 540h108m244-2h151m-54 20h60m-482 11h278m-165-12h109m44-69h58"/>
+<path stroke="#ffba86" stroke-width="3" d="M514 484h68m-48 6h20m-36 8h49m-36 6h47m-60 11h38m-29 9h53m-25 9h-28m18 17h31"/>
+<g transform="translate(360 500)"><path fill="#d4f1f4" d="M0 26h14V13h18V7h10V0h2v7h9v6h44v-6h19v6h14v13h14l-9 8H9Z"/><path stroke="#112840" stroke-width="5" stroke-dasharray="6 3" d="M18 20h110"/><path fill="#09182e" d="M0 29h144l-12 11H12Z"/></g></svg>
+</section>
+<div class="wrap proof"><span>25+ years in technology</span><span>Work directly with owner Mike Kneip</span><span>On-site across Greater Seattle</span></div>
+<div class="light">
+<div class="wrap directory">
+    <div class="rail">
+    <nav id="service-list" aria-label="Services">
+        <small>Explore services</small>
+        <a href="#support"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v6q0 4-8 4M3 12h4v6H3zM17 12h4v6h-4z"/></svg>Everyday IT support</a>
+        <a href="#azure"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-1-10 7 7 0 0 1 14 2 4 4 0 0 1-1 8Z"/></svg>Azure &amp; Windows Server</a>
+        <a href="#m365"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6ZM8 12l3 3 5-6"/></svg>Microsoft security</a>
+        <a href="#software"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>Business software</a>
+        <a href="#automation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3q0 9 9 9-9 0-9 9 0-9-9-9 9 0 9-9ZM19 2v6m-3-3h6m-3 12v4m-2-2h4"/></svg>AI &amp; automation</a>
+        <a href="#hardware"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20v13H2zM12 17v4m-5 0h10"/></svg>Hardware &amp; networks</a>
+    </nav>
+    <p class="direct">Have a question?<br><a href="mailto:michaelk@tvcconsulting.com">Email Mike →</a></p>
+    </div>
+    <div class="offers">
+        <section id="support" aria-labelledby="support-title">
+            <h2 id="support-title">Everyday IT support</h2>
+            <p class="lead">When Outlook won’t open or the office loses internet, your staff needs someone to call. We troubleshoot the problem, work with your vendors and follow up with the person who reported it.</p>
+            <h3>Help desk &amp; Microsoft 365</h3>
+            <p>Get people back into their accounts, fix mail delivery in Exchange Online and resolve issues with Teams calls, printers and Wi-Fi.</p>
+            <h3>New hires &amp; departures</h3>
+            <p>Set up a Windows laptop with Microsoft Intune, assign licenses and grant access to the right files. When someone leaves, revoke access and transfer their files to a colleague.</p>
+            <h3>SharePoint &amp; OneDrive</h3>
+            <p>Move shared folders off an aging file server, organize files by team and make sure the right people can find and edit them.</p>
+            <div class="links">
+                <a href="#contact">Talk to Mike about ongoing support →</a>
+                <a class="back" href="#service-list">All services ↑</a>
             </div>
         </section>
 
-        <section id="service-list">
-            <div class="container">
-                <div class="section-head">
-                    <div><span class="eyebrow">Choose the decision in front of you</span><h2>Six ways TVC can help.</h2></div>
-                    <p>Start with one practical problem. TVC will help you understand the options, define what success looks like, and decide whether a focused engagement can create measurable value.</p>
-                </div>
-                <div class="service-index">
-                    <a href="#hardware"><span class="service-number">01</span><h3>Hardware &amp; AI infrastructure</h3><p>Plan, source, deploy, manage, and refresh business systems and new AI-ready compute.</p></a>
-                    <a href="#m365"><span class="service-number">02</span><h3>Microsoft 365 AI readiness</h3><p>Prepare permissions, data, Teams, and SharePoint before AI reaches sensitive business content.</p></a>
-                    <a href="#automation"><span class="service-number">03</span><h3>Secure AI workflow automation</h3><p>Reduce manual work across email, documents, approvals, reporting, and business handoffs.</p></a>
-                    <a href="#qa"><span class="service-number">04</span><h3>Business Central QA</h3><p>Turn critical business workflows into repeatable AI-assisted testing and clear evidence.</p></a>
-                    <a href="#azure"><span class="service-number">05</span><h3>Azure engineering &amp; cost control</h3><p>Find waste, retire risk, preserve recovery options, and align cloud resources with actual value.</p></a>
-                    <a href="#web"><span class="service-number">06</span><h3>AI-assisted web content</h3><p>Keep a business website accurate and useful without turning every change into a project.</p></a>
-                </div>
+        <section id="azure" aria-labelledby="azure-title">
+            <h2 id="azure-title">Azure &amp; Windows Server</h2>
+            <p class="lead">When a server needs replacing, we compare the cost of new hardware with running the application in Azure. We check what depends on that server before recommending a move.</p>
+            <h3>Cloud architecture &amp; migration</h3>
+            <p>Map how your applications use Windows Server, Active Directory and SQL Server. Design the Azure network, connect your offices and rehearse the move with a rollback plan.</p>
+            <h3>Backup &amp; recovery</h3>
+            <p>Restore a server in an isolated environment, open the application and check the data with your staff. Document how long recovery takes and what to do first.</p>
+            <h3>Azure cost control</h3>
+            <p>Trace the monthly bill to individual virtual machines, disks and backups. Identify what you can resize or retire and which recovery copies you need to keep.</p>
+            <p class="result">In one Azure review, we identified about <strong>$800 a month in projected savings</strong> from unused resources and backup storage.</p>
+            <div class="links">
+                <a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%E2%80%99d%20like%20to%20talk%20about%20our%20servers%20and%20Azure%20environment.">Discuss an Azure project in Teams →</a>
+                <a class="back" href="#service-list">All services ↑</a>
             </div>
         </section>
 
-        <div class="offers">
-            <section class="offer" id="hardware">
-                <div class="container offer-grid">
-                    <div class="offer-copy">
-                        <span class="eyebrow">Hardware lifecycle &amp; AI infrastructure</span>
-                        <h2>Computer hardware is strategic again.</h2>
-                        <p>AI demand, rising component costs, privacy requirements, and new on-premises workloads have made hardware decisions consequential again. TVC connects the business case to lifecycle timing, specifications, sourcing, deployment, and support.</p>
-                        <div class="actions"><a class="button" href="/computer-hardware/">Explore hardware services</a></div>
-                    </div>
-                    <div class="deliverables"><h3>Common starting points</h3><ul><li>Aging workstation, server, storage, or network fleet</li><li>A major purchase that is difficult to compare</li><li>Lifecycle standards, replacement timing, and budget planning</li><li>Private, local, or hybrid AI infrastructure evaluation</li></ul></div>
-                </div>
-            </section>
-
-            <section class="offer" id="m365">
-                <div class="container offer-grid">
-                    <div class="offer-copy">
-                        <span class="eyebrow">Microsoft 365 AI readiness</span>
-                        <h2>Make business data useful to AI without making it available to everyone.</h2>
-                        <p>Copilot and other assistants inherit the reality of your permissions, sharing practices, Teams, SharePoint sites, and accumulated content. TVC helps clean up the environment, identify exposure, and create practical guardrails before rollout.</p>
-                        <div class="actions"><a class="button" href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%27m%20considering%20a%20Microsoft%20365%20AI%20readiness%20project%20and%20would%20like%20to%20schedule%20a%2020-minute%20Teams%20conversation." target="_blank" rel="noopener noreferrer">Discuss This Project in Teams</a></div>
-                    </div>
-                    <div class="deliverables"><h3>A focused review can cover</h3><ul><li>SharePoint, Teams, and OneDrive permissions</li><li>External sharing and sensitive content exposure</li><li>Information ownership and cleanup priorities</li><li>Copilot rollout guardrails and pilot design</li></ul></div>
-                </div>
-            </section>
-
-            <section class="offer" id="automation">
-                <div class="container offer-grid">
-                    <div class="offer-copy">
-                        <span class="eyebrow">Secure AI workflow automation</span>
-                        <h2>Remove the repetitive work between people and systems.</h2>
-                        <p>TVC designs controlled AI assistants and automations around real workflows: triaging email, processing documents, assembling reports, routing approvals, finding information, and moving work between Microsoft 365 and established business applications.</p>
-                        <div class="actions"><a class="button" href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%27m%20considering%20a%20new%20AI%20workflow%20project%20and%20would%20like%20to%20schedule%20a%2020-minute%20Teams%20conversation." target="_blank" rel="noopener noreferrer">Discuss This Project in Teams</a></div>
-                    </div>
-                    <div class="deliverables"><h3>What makes an automation useful</h3><ul><li>A narrow job with an observable result</li><li>Approved data sources and clear access controls</li><li>Human review where judgment still matters</li><li>Logs, exceptions, and an operating owner</li></ul></div>
-                </div>
-            </section>
-
-            <section class="offer" id="qa">
-                <div class="container offer-grid">
-                    <div class="offer-copy">
-                        <span class="eyebrow">AI-assisted Business Central QA</span>
-                        <h2>Test critical workflows before users do.</h2>
-                        <p>TVC turns important Business Central processes into repeatable testing: executing workflows, checking results, capturing screenshots and documents, and producing evidence an implementation team can act on.</p>
-                        <div class="actions"><a class="button" href="/business-central-ai-testing/">Explore Business Central testing</a></div>
-                    </div>
-                    <div class="deliverables"><h3>A strong first use case</h3><ul><li>A workflow the next release cannot afford to break</li><li>Repeatable inputs and expected results</li><li>Testing that is important but routinely squeezed</li><li>A team that needs clearer defect evidence</li></ul></div>
-                </div>
-            </section>
-
-            <section class="offer" id="azure">
-                <div class="container offer-grid">
-                    <div class="offer-copy">
-                        <span class="eyebrow">Azure engineering &amp; cost control</span>
-                        <h2>Know what is running, what it costs, and what still matters.</h2>
-                        <p>Cloud estates accumulate unused resources, old backups, oversized systems, and unclear dependencies. TVC combines AI-assisted inventory and analysis with senior Azure engineering to reduce spend without casually removing recovery options or business value.</p>
-                        <div class="actions"><a class="button" href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%27m%20considering%20an%20Azure%20cost%20and%20resource%20management%20project%20and%20would%20like%20to%20schedule%20a%2020-minute%20Teams%20conversation." target="_blank" rel="noopener noreferrer">Discuss This Project in Teams</a></div>
-                    </div>
-                    <div class="deliverables"><h3>Typical review areas</h3><ul><li>Virtual machines, storage, backups, and network resources</li><li>Monthly cost drivers and avoidable waste</li><li>Retirement sequencing and recovery requirements</li><li>Security posture and operating documentation</li></ul></div>
-                </div>
-            </section>
-
-            <section class="offer" id="web">
-                <div class="container offer-grid">
-                    <div class="offer-copy">
-                        <span class="eyebrow">AI-assisted web content operations</span>
-                        <h2>Keep the website current without starting a project every time.</h2>
-                        <p>TVC combines AI-assisted drafting and implementation with version control and human approval. The result is a faster path from a plain-English business request to a reviewed, traceable website update.</p>
-                        <div class="actions"><a class="button" href="/ai-web-content/">See the always-on web service</a></div>
-                    </div>
-                    <div class="deliverables"><h3>Useful for</h3><ul><li>New service pages and landing pages</li><li>Routine copy, offer, and contact updates</li><li>Technical and business content that needs review</li><li>Small sites that need disciplined ongoing attention</li></ul></div>
-                </div>
-            </section>
-        </div>
-
-        <section class="process-section">
-            <div class="container">
-                <div class="section-head">
-                    <div><span class="eyebrow">A low-friction way to begin</span><h2>Start narrow. Prove value. Expand deliberately.</h2></div>
-                    <p>The first meeting can happen in Teams. If the opportunity benefits from an on-site review, TVC serves the Greater Seattle area in person.</p>
-                </div>
-                <div class="process-grid">
-                    <article class="process"><small>01</small><h3>Focused review</h3><p>Clarify the business decision, current environment, risks, and evidence required to move forward.</p></article>
-                    <article class="process"><small>02</small><h3>Practical pilot</h3><p>Implement one bounded improvement with explicit success criteria and operating controls.</p></article>
-                    <article class="process"><small>03</small><h3>Operate and improve</h3><p>Document the result, support what works, and expand only when the business case remains clear.</p></article>
-                </div>
+        <section id="m365" aria-labelledby="m365-title">
+            <h2 id="m365-title">Microsoft security</h2>
+            <p class="lead">Can a former contractor still open your files? Could someone sign in to payroll from an unmanaged laptop? We check who has access, close gaps and test changes with a small group first.</p>
+            <h3>Identity &amp; sign-in</h3>
+            <p>Review administrator roles, guest accounts and sign-in activity in Microsoft Entra ID. Set up multifactor authentication and Conditional Access rules for sensitive applications.</p>
+            <h3>Devices &amp; threat response</h3>
+            <p>Use Intune to manage updates and encryption, investigate Microsoft Defender alerts and check affected devices and accounts after a suspicious sign-in.</p>
+            <h3>Sharing &amp; Copilot readiness</h3>
+            <p>Review Teams membership, SharePoint permissions and OneDrive sharing links. Test what pilot users can find with Microsoft 365 Copilot before a wider rollout.</p>
+            <div class="links">
+                <a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%E2%80%99d%20like%20to%20talk%20about%20Microsoft%20365%20security%20and%20Copilot%20readiness.">Discuss Microsoft 365 security in Teams →</a>
+                <a class="back" href="#service-list">All services ↑</a>
             </div>
         </section>
 
-        <section>
-            <div class="container">
-                <div class="section-head">
-                    <div><span class="eyebrow">Best fit</span><h2>Established businesses with real operating dependencies.</h2></div>
-                    <p>TVC is a strong fit when systems have history, data has accumulated, people depend on the technology every day, and the right answer must account for more than a product demonstration.</p>
-                </div>
-                <div class="fit-grid">
-                    <article class="fit"><strong>Small business owners</strong><p>You need a senior partner who can connect the technology decision to cash flow, risk, customer service, and growth.</p></article>
-                    <article class="fit"><strong>Mid-market decision makers</strong><p>You need focused outside expertise that can work with internal teams, vendors, and established systems.</p></article>
-                    <article class="fit"><strong>Microsoft-centered environments</strong><p>Your operation depends on Microsoft 365, Azure, Teams, SharePoint, Business Central, or related business applications.</p></article>
-                    <article class="fit"><strong>Practical AI adopters</strong><p>You want a useful operating result, clear controls, and evidence of value instead of an open-ended AI experiment.</p></article>
-                </div>
+        <section id="software" aria-labelledby="software-title">
+            <h2 id="software-title">Business software &amp; data</h2>
+            <p class="lead">If your team enters the same order in two systems or spends Friday rebuilding a spreadsheet, we can connect the applications and automate the report.</p>
+            <h3>Custom .NET applications</h3>
+            <p>Maintain C# and ASP.NET applications, connect them to other systems through APIs and use Azure DevOps to test and release changes.</p>
+            <h3>SQL Server &amp; Power BI</h3>
+            <p>Investigate slow queries, tune databases and build Power BI reports from sales, inventory or accounting data. Reconcile the figures with your source system.</p>
+            <h3 id="qa">Dynamics 365 Business Central</h3>
+            <p>Test pricing, invoices, posting and printed documents before an upgrade or a move from Dynamics NAV. Give developers repeatable steps and screenshots when results differ.</p>
+            <p class="result">For a freight business, we documented <strong>25+ test runs</strong> to check customer rates, billing and reports during a Business Central migration.</p>
+            <div class="links">
+                <a href="/business-central-ai-testing/">See how we test Business Central →</a>
+                <a class="back" href="#service-list">All services ↑</a>
             </div>
         </section>
 
-        <section class="cta-section">
-            <div class="container cta">
-                <span class="eyebrow">Focused technology review</span>
-                <h2>Bring Mike one important decision.</h2>
-                <p>Describe the system, workflow, infrastructure concern, or AI opportunity in front of you. Mike will help you determine whether TVC is a fit and what a useful first step would require.</p>
-                <a class="button" href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%27m%20considering%20a%20new%20technology%20project%20for%20my%20company%20and%20would%20like%20to%20schedule%20a%2020-minute%20Teams%20conversation." target="_blank" rel="noopener noreferrer">Discuss a New Project in Teams <span aria-hidden="true">&rarr;</span></a>
-                <p class="microcopy">For prospective clients and new projects. Existing customers should continue using their established support channel. Teams opens with a draft; nothing is sent until you choose Send.</p>
+        <section id="automation" aria-labelledby="automation-title">
+            <h2 id="automation-title">AI &amp; automation</h2>
+            <p class="lead">An invoice arrives by email. An AI agent reads it, compares it with the purchase order and flags a price difference. Your team reviews the discrepancy before anyone approves payment.</p>
+            <h3>Microsoft Power Platform</h3>
+            <p>Build a request form in Power Apps and use Power Automate to route it to the right approver, send reminders and record the decision.</p>
+            <h3>Copilot Studio &amp; Azure OpenAI</h3>
+            <p>Build an agent that answers questions from approved SharePoint documents or extracts details from incoming files. Test it on past cases and send exceptions to a person for review.</p>
+            <h3 id="web">AI-assisted website updates</h3>
+            <p>Turn a plain-English request into a draft page, review the changes and keep a version you can restore. <a href="/ai-web-content/">Explore website updates →</a></p>
+            <div class="links">
+                <a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%E2%80%99d%20like%20to%20talk%20about%20an%20AI%20workflow%20for%20my%20business.">Discuss an AI workflow in Teams →</a>
+                <a class="back" href="#service-list">All services ↑</a>
             </div>
         </section>
-    </main>
 
-    <footer>
-        <div class="container footer-inner">
-            <span>&copy; 2026 TVC Consulting &bull; Seattle, Washington</span>
-            <span>1211 E Denny Way, #135, Seattle, WA 98122</span>
-            <span>Main: <a href="tel:+12062855370">206-285-5370</a> &bull; Mike: <a href="tel:+12069058639">206-905-8639</a></span>
-            <span><a href="https://www.linkedin.com/in/michaelkneip/" target="_blank" rel="noopener noreferrer">LinkedIn: Michael Kneip</a></span>
-        </div>
-    </footer>
-</body>
-</html>
+        <section id="hardware" aria-labelledby="hardware-title">
+            <h2 id="hardware-title">Hardware &amp; networks</h2>
+            <p class="lead">Opening a second office or replacing a fleet of laptops? We plan the purchase, compare quotes, install the equipment and support your staff after the switch.</p>
+            <h3>Computers &amp; servers</h3>
+            <p>Match laptops, workstations, servers and storage to the applications people use. Set a replacement schedule so purchases fit the budget.</p>
+            <h3>Office connectivity</h3>
+            <p>Troubleshoot Wi-Fi coverage, configure firewalls and VPNs, connect branch offices and test what happens if the main internet connection fails.</p>
+            <h3>On-site AI infrastructure</h3>
+            <p>Compare running an AI workload on your own hardware with using a cloud service. Factor in data access, performance, equipment costs and ongoing support.</p>
+            <div class="links">
+                <a href="/computer-hardware/">Explore hardware services →</a>
+                <a class="back" href="#service-list">All services ↑</a>
+            </div>
+        </section>
+    </div>
+</div>
+</div>
+</main>
+<script>
+// All navigation works without JavaScript. Highlight the section being read on desktop.
+const links = Array.from(document.querySelectorAll('#service-list a'));
+const sections = links.map(link => document.querySelector(link.hash));
+const desktop = window.matchMedia('(min-width: 851px)');
+let current;
+function markSection() {
+    const threshold = window.innerHeight * 0.27;
+    const active = desktop.matches && links.find((link, i) => {
+        const rect = sections[i].getBoundingClientRect();
+        return rect.top <= threshold && rect.bottom > threshold;
+    });
+    if (active === current) return;
+    if (current) current.removeAttribute('aria-current');
+    if (active) active.setAttribute('aria-current', 'location');
+    current = active;
+}
+window.addEventListener('scroll', markSection, {passive:true});
+window.addEventListener('resize', markSection);
+markSection();
+</script>
+<footer id="contact"><div class="wrap">
+<small>Talk to Mike Kneip · Owner, TVC Consulting</small>
+<h2>What do you need help with?</h2>
+<p>Tell me what’s happening and who it affects. We can start with a call, meet on Teams or arrange an on-site visit in Greater Seattle.</p>
+<div class="actions"><a class="button" href="tel:+12069058639">Call Mike · 206-905-8639</a>
+<a href="mailto:michaelk@tvcconsulting.com">michaelk@tvcconsulting.com</a>
+<a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%E2%80%99d%20like%20to%20talk%20about%20IT%20services%20for%20my%20company.">Chat in Teams →</a></div>
+<p style="font-size:14px">Existing clients, please use your usual support channel.</p>
+<address class="row"><span>TVC Consulting · 1211 E Denny Way, #135, Seattle, WA 98122</span><span>Main office <a href="tel:+12062855370">206-285-5370</a> · <a href="https://www.linkedin.com/in/michaelkneip/">LinkedIn</a></span></address>
+</div></footer></body></html>
