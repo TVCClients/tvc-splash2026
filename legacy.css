@@ -1,0 +1,78 @@
+/* Shared TVC service detail pages. Keep the navigation and contact bar independent. */
+main {
+  --ink:#102643; --ink-soft:#415671; --blue:#006e68; --blue-dark:#09182e;
+  --cyan:#168d83; --mint:#65e5cd; --lime:#65e5cd; --wash:#f4f8fb;
+  --shadow:none; --muted:#c1d2e5; --text-muted:#c1d2e5; --text-main:#fff;
+  --primary-blue:#65e5cd; --accent-teal:#65e5cd; --glass-shadow:none;
+  background:#09182e; color:#fff; font:17px/1.6 system-ui,sans-serif;
+  overflow-wrap:break-word;
+}
+main > section {padding:clamp(46px,6vw,78px) 0}
+main .container {width:min(1160px,89%); max-width:none; padding-inline:0}
+main :is(h1,h2,h3) {line-height:1.1; letter-spacing:-.04em; font-weight:680; text-wrap:balance}
+main h2 {font-size:clamp(29px,3.35vw,46px)}
+main h3 {font-size:21px; letter-spacing:-.025em}
+main .hero {background:#09182e; padding:clamp(42px,6vw,86px) 0 36px; color:#fff}
+main .hero::after, main .cta::after {display:none}
+main .hero h1 {font-size:clamp(34px,4.5vw,60px); margin:18px 0 24px; background:none; -webkit-text-fill-color:currentColor}
+main .hero :is(h1 span,.eyebrow), main .cta .eyebrow, main .tag, main :is(.card-number,.deliver-icon,.step::before) {color:#65e5cd}
+main :is(.eyebrow,.tag) {font-size:12px; letter-spacing:1.8px; font-weight:750}
+main .hero :is(.lede,.text-lead) {font-size:clamp(17px,1.4vw,20px); color:#c1d2e5; max-width:680px}
+main .hero .microcopy, main .cta :is(p,.microcopy) {color:#c1d2e5}
+main :is(.hero,.cta) :is(.button,.btn) {background:#65e5cd; color:#09182e; border:1px solid transparent; box-shadow:none; border-radius:8px; padding:12px 20px; font-size:15px; font-weight:650; text-align:center; min-height:48px}
+main :is(.hero,.cta) :is(.button,.btn):hover {background:#9bffea; transform:none}
+main .hero :is(.button.secondary,.btn-secondary) {background:transparent; color:white; border-color:#7390a7}
+main .hero :is(.button.secondary,.btn-secondary):hover {color:#09182e}
+main .hero :is(.architecture-card,.test-card) {color:#102643; border-radius:12px}
+main .hero :is(.check em,.stack-layer span) {color:#415671}
+main .stack-layer.ai {background:#e6f9f5; border-color:#7fc7bf}
+main :is(.proof-strip,.signal-bar) {background:none; box-shadow:none; border:0; border-top:1px solid #ffffff38; border-radius:0; margin-top:3rem}
+main :is(.proof-item,.signal) {border-color:#ffffff30; padding:16px}
+main :is(.proof-item,.signal) strong {color:#fff; font-size:15px}
+main :is(.proof-item,.signal) span {display:block; margin-top:4px; color:#c1d2e5; font-size:14px}
+main > section:not(.hero,.blue-section,.agent-section,.cta-section,.container) {
+  --line:#cedae6; --muted:#415671; --card:white; color:#102643; background:#f4f8fb;
+}
+main > section:not(.hero,.blue-section,.agent-section) :is(.step::before,.card-number,.deliver-icon,.eyebrow) {color:#006e68}
+main :is(.agent-section,.proof,.cta) {background:#102643; color:#fff; --muted:#c1d2e5; --line:#ffffff30}
+main > section :is(.mike-copy,.case-copy,.proof) .eyebrow, main .cta-section .cta .eyebrow {color:#65e5cd}
+main .proof-copy p {color:#c1d2e5}
+main :is(.section-head,.hero-grid,.agent-layout,.proof,.case-study,.mike-grid) > * {min-width:0}
+main :is(.problem,.change-card,.card,.fit,.guardrail) {background:none; border-radius:0; border:0; border-top:1px solid #adbfcd; padding:1.4rem 0}
+main :is(.capability,.service) span {background:#65e5cd15}
+main :is(.problem,.change-card,.card,.fit,.guardrail,.service,.capability,.process-step,.decision,.step,details) p {font-size:16px}
+main .decision.recommended {box-shadow:none}
+main .cta {padding:clamp(22px,5vw,60px)}
+main :is(.cta-section,.agent-section) {background:#09182e}
+main section.container {padding-block:0; scroll-margin-top:30px}
+main section.container.hero {padding-block:clamp(40px,5vw,72px) 24px}
+main .tag {background:none; border:none; padding:0}
+main .text-small {font-size:16px}
+main .glass-card {background:#102643; border:0; border-radius:10px; padding:24px}
+main .glass-card:hover {transform:none}
+main .credibility-strip {margin:20px 0 0; gap:20px; border-color:#ffffff30}
+main .badge {border:0; background:none; padding:0; font-size:15px; color:#fff}
+main .badge::before {content:"✓"; color:#65e5cd; margin-right:8px}
+main :is(.services-grid,.pipeline,.tier-grid) > .glass-card {min-width:0}
+main .container > :is(.pipeline,.services-grid):has(.glass-card) {grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px}
+main .commit-strip, main .revision-log {overflow-wrap:anywhere}
+main .revision-log .rev {text-decoration:underline; text-underline-offset:4px}
+main .revision-log li {border-color:#ffffff30}
+main #revisions {padding-bottom:64px}
+main a:focus-visible,main summary:focus-visible {outline:3px solid currentColor; outline-offset:4px}
+@media(max-width:1080px) {
+  main .container > :is(.pipeline,.services-grid):has(.glass-card) {grid-template-columns:repeat(2,minmax(0,1fr))}
+  main .section-head {gap:22px}
+  main .case-results, main .outcomes {grid-template-columns:1fr}
+}
+@media(max-width:680px) {
+  main .container > :is(.pipeline,.services-grid):has(.glass-card),main .tier-grid,main .proof-strip,main .signal-bar {grid-template-columns:1fr}
+  main .hero :is(.button,.btn) {width:100%}
+  main :is(.signal,.proof-item) {border:0; border-bottom:1px solid #ffffff30; padding:12px 0}
+  main :is(.section-head,.hero-grid) {gap:18px}
+  main .test-card,main .architecture-card,main .run-content {padding:14px}
+  main .hero-grid :is(.test-top,.architecture-top),main .run-title {flex-wrap:wrap}
+  main :is(.check,.run-step) {padding:9px; gap:6px; grid-template-columns:24px minmax(0,1fr)}
+  main .check em,main .run-step span:last-child {grid-column:2}
+  main .revision-log .rev-note {flex-basis:100%}
+}

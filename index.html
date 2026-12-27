@@ -72,17 +72,26 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
 .reach p+p{margin-top:16px}
 .proof a{text-decoration-color:#65e5cd}
 @media(max-width:760px){.reach .wrap{display:block}.reach{padding:46px 0}.reach h2{margin-bottom:22px}}
-</style></head>
+</style><link rel="stylesheet" href="/tvc.css">
+<script src="/tvc.js" defer></script>
+</head>
 <body>
-<header class="wrap"><a class="logo" href="/"><b>TVC</b> Consulting</a>
-<nav aria-label="Main"><a href="#services">Services</a><a href="#work">Recent work</a><a href="/computer-hardware/">Hardware</a><a class="call" href="#contact">Talk to Mike →</a></nav></header>
-<main>
+<a href="#main" class="tvc-jump">Skip to content</a>
+<header class="tvc-head">
+  <div class="bar">
+    <a class="word" href="/"><b>TVC</b> Consulting</a>
+    <nav class="wide" aria-label="Main"><a href="/#start">Start here</a><a href="/services/">Services</a><a href="/freight/">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a></nav>
+    <details><summary>Menu</summary><nav class="menu" aria-label="Mobile"><a href="/" aria-current="page">Home</a><a href="/#start">Start here</a><a href="/services/">Services</a><a href="/freight/">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a><a href="#contact">Talk to Mike</a></nav></details>
+    <a class="chat" href="#contact">Talk to Mike →</a>
+  </div>
+</header>
+<main id="main">
 <section class="hero">
 <div class="wrap"><div class="intro">
 <small>Pacific Northwest IT consulting</small>
 <h1>Everyday IT support.<br>Deep Microsoft<br>expertise.<br><em>Practical AI.</em></h1>
-<p>We’re the people your team can call when email stops working. We also help small and midsize businesses move servers to Azure and use AI to automate work like invoice processing.</p>
-<div class="actions"><a class="button" href="tel:+12069058639">Call Mike directly</a><a href="mailto:michaelk@tvcconsulting.com">Email Mike →</a></div>
+<p>Call us when email stops working. Bring us in when you need to move servers to Azure or put AI to work. <a href="#start">Choose a starting point</a> and talk it through with Mike Kneip.</p>
+<div class="actions"><a class="button slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes →</a><a href="tel:+12069058639">Call Mike directly</a></div>
 </div></div>
 <svg class="sky" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax meet" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -149,8 +158,98 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
 </g>
 </svg></section>
 <div class="wrap proof"><span>25+ years in technology</span><span>Work directly with owner Mike Kneip</span><span><a href="#locations">Bellevue, Seattle &amp; beyond ↓</a></span></div>
+<section id="start" aria-labelledby="start-title">
+<div class="wrap">
+<small>Talk directly with the owner</small>
+<h2 id="start-title">Where should we start?</h2>
+<div class="routes">
+  <div class="topics"><a href="#second-opinion" aria-controls="second-opinion"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v6q0 4-8 4M3 12h4v6H3zM17 12h4v6h-4z"/></svg><span>We’re unhappy with our IT support.</span></a>
+<a href="#access-review" aria-controls="access-review"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6ZM8 12l3 3 5-6"/></svg><span>Who can get into our Microsoft 365?</span></a>
+<a href="#cost-review" aria-controls="cost-review"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-1-10 7 7 0 0 1 14 2 4 4 0 0 1-1 8Z"/></svg><span>Are we overpaying for Microsoft?</span></a>
+<a href="#ai-project" aria-controls="ai-project"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3q0 9 9 9-9 0-9 9 0-9-9-9 9 0 9-9ZM19 2v6m-3-3h6m-3 12v4m-2-2h4"/></svg><span>Where would AI actually help us?</span></a>
+<a href="#modernize" aria-controls="modernize"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg><span>We’re stuck with an aging application.</span></a>
+</div>
+  <div aria-live="polite"><div class="response" id="second-opinion" tabindex="-1">
+    <small>Talk it through with Mike</small>
+    <h3>Get a second opinion</h3>
+    <p>Bring one problem that keeps coming back. We’ll talk through how it’s been handled, what to ask your provider and whether it makes sense to change support.</p>
+    <div class="how"><a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes →</a><a href="/services/#support">Support options →</a></div>
+    <details>
+      <summary>Request a 20-minute call by email</summary>
+      <label hidden for="note-second-opinion">A few details or times that work for you (optional)</label>
+      <textarea hidden id="note-second-opinion" rows="3" maxlength="350" placeholder="A sentence or two is enough."></textarea>
+      <p class="note">Leave out passwords and private business details. Review and send the draft in your email app. Mike will confirm a time.</p>
+      <div class="how"><a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20IT%20support%20%E2%80%A2%2020-minute%20call&amp;body=Hi%20Mike%2C%0D%0A%0D%0ACould%20we%20set%20up%20a%2020-minute%20call%20to%20discuss%20a%20second%20opinion%20on%20our%20IT%20support%3F%20Please%20let%20me%20know%20what%20works%20for%20you." class="draft">Open email draft →</a><button class="copy" type="button" hidden>Copy request</button></div>
+      <div class="status" role="status"></div>
+    </details>
+    <a class="shortcut" href="#start">All five topics ↑</a>
+</div>
+<div class="response" id="access-review" tabindex="-1">
+    <small>Talk it through with Mike</small>
+    <h3>Review Microsoft 365 access</h3>
+    <p>Start with former employees, outside guests and administrator accounts. We’ll discuss which accounts and files concern you most and outline a review that delivers a prioritized list of fixes.</p>
+    <div class="how"><a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes →</a><a href="/services/#access-scope">What the review covers →</a></div>
+    <details>
+      <summary>Request a 20-minute call by email</summary>
+      <label hidden for="note-access-review">A few details or times that work for you (optional)</label>
+      <textarea hidden id="note-access-review" rows="3" maxlength="350" placeholder="A sentence or two is enough."></textarea>
+      <p class="note">Leave out passwords and private business details. Review and send the draft in your email app. Mike will confirm a time.</p>
+      <div class="how"><a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Access%20review%20%E2%80%A2%2020-minute%20call&amp;body=Hi%20Mike%2C%0D%0A%0D%0ACould%20we%20set%20up%20a%2020-minute%20call%20to%20discuss%20a%20Microsoft%20365%20access%20review%3F%20Please%20let%20me%20know%20what%20works%20for%20you." class="draft">Open email draft →</a><button class="copy" type="button" hidden>Copy request</button></div>
+      <div class="status" role="status"></div>
+    </details>
+    <a class="shortcut" href="#start">All five topics ↑</a>
+</div>
+<div class="response" id="cost-review" tabindex="-1">
+    <small>Talk it through with Mike</small>
+    <h3>Find the costs worth checking</h3>
+    <p>Bring a question about your Microsoft 365 licenses or Azure bill. We’ll identify the first charges to investigate and what to verify before cutting anything.</p>
+    <div class="how"><a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes →</a><a href="/services/#azure">Azure cost reviews →</a></div>
+    <details>
+      <summary>Request a 20-minute call by email</summary>
+      <label hidden for="note-cost-review">A few details or times that work for you (optional)</label>
+      <textarea hidden id="note-cost-review" rows="3" maxlength="350" placeholder="A sentence or two is enough."></textarea>
+      <p class="note">Leave out passwords and private business details. Review and send the draft in your email app. Mike will confirm a time.</p>
+      <div class="how"><a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Cost%20review%20%E2%80%A2%2020-minute%20call&amp;body=Hi%20Mike%2C%0D%0A%0D%0ACould%20we%20set%20up%20a%2020-minute%20call%20to%20discuss%20our%20Microsoft%20licenses%20or%20Azure%20costs%3F%20Please%20let%20me%20know%20what%20works%20for%20you." class="draft">Open email draft →</a><button class="copy" type="button" hidden>Copy request</button></div>
+      <div class="status" role="status"></div>
+    </details>
+    <a class="shortcut" href="#start">All five topics ↑</a>
+</div>
+<div class="response" id="ai-project" tabindex="-1">
+    <small>Talk it through with Mike</small>
+    <h3>Choose one workflow to test</h3>
+    <p>Tell us about a task someone repeats every week. We’ll sketch a small test, identify what a person should check and agree on how to measure time saved.</p>
+    <div class="how"><a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes →</a><a href="/services/#automation">AI examples →</a></div>
+    <details>
+      <summary>Request a 20-minute call by email</summary>
+      <label hidden for="note-ai-project">A few details or times that work for you (optional)</label>
+      <textarea hidden id="note-ai-project" rows="3" maxlength="350" placeholder="A sentence or two is enough."></textarea>
+      <p class="note">Leave out passwords and private business details. Review and send the draft in your email app. Mike will confirm a time.</p>
+      <div class="how"><a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20AI%20project%20%E2%80%A2%2020-minute%20call&amp;body=Hi%20Mike%2C%0D%0A%0D%0ACould%20we%20set%20up%20a%2020-minute%20call%20to%20discuss%20a%20possible%20AI%20workflow%3F%20Please%20let%20me%20know%20what%20works%20for%20you." class="draft">Open email draft →</a><button class="copy" type="button" hidden>Copy request</button></div>
+      <div class="status" role="status"></div>
+    </details>
+    <a class="shortcut" href="#start">All five topics ↑</a>
+</div>
+<div class="response" id="modernize" tabindex="-1">
+    <small>Talk it through with Mike</small>
+    <h3>Decide what to keep or replace</h3>
+    <p>Pick one process your staff relies on. We’ll discuss what would break if the software changed and compare fixing it, connecting it to newer tools or replacing it.</p>
+    <div class="how"><a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes →</a><a href="/services/#software">Software services →</a></div>
+    <details>
+      <summary>Request a 20-minute call by email</summary>
+      <label hidden for="note-modernize">A few details or times that work for you (optional)</label>
+      <textarea hidden id="note-modernize" rows="3" maxlength="350" placeholder="A sentence or two is enough."></textarea>
+      <p class="note">Leave out passwords and private business details. Review and send the draft in your email app. Mike will confirm a time.</p>
+      <div class="how"><a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Modernization%20%E2%80%A2%2020-minute%20call&amp;body=Hi%20Mike%2C%0D%0A%0D%0ACould%20we%20set%20up%20a%2020-minute%20call%20to%20discuss%20our%20business%20application%3F%20Please%20let%20me%20know%20what%20works%20for%20you." class="draft">Open email draft →</a><button class="copy" type="button" hidden>Copy request</button></div>
+      <div class="status" role="status"></div>
+    </details>
+    <a class="shortcut" href="#start">All five topics ↑</a>
+</div>
+</div>
+</div>
+</div>
+</section>
 <section class="light" id="services"><div class="wrap">
-<small>Services</small><h2>What do you need help with?</h2>
+<small>Services</small><h2>How we help your business</h2>
 <div class="grid">
 <article>
 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v6q0 4-8 4M3 12h4v6H3zM17 12h4v6h-4z"/></svg>
@@ -183,11 +282,11 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
 <small>Recent work</small><h2>Microsoft engineering in practice</h2>
 <div class="grid cases">
 <article><div class="stat">~$800/month</div><h3>Projected Azure savings</h3>
-<p>We reviewed a client’s virtual machines, backup vaults and storage bills with AI assistance. We retired unused resources and moved older backups to lower-cost storage while keeping the recovery data the business needed.</p>
+<p>We retired unused Azure resources and moved older backups to lower-cost storage. We estimated those changes would reduce the client’s bill by about $800 a month.</p>
 <a href="/services/#azure">Azure cost reviews →</a></article>
 <article><div class="stat">25+ test runs</div><h3>Business Central migration</h3>
 <p>Would the new system charge the right freight rate for each customer? We used AI to repeat billing workflows, check the math and give developers screenshots and sample bills so they could reproduce errors.</p>
-<a href="/business-central-ai-testing/">Business Central testing →</a></article>
+<a href="/freight/">See the freight billing checklist →</a></article>
 </div></div></section>
 <section class="reach" id="locations" aria-labelledby="locations-title">
     <div class="wrap">
@@ -203,13 +302,18 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
     </div>
 </section>
 </main>
-<footer id="contact" style="background:#102643"><div class="wrap">
-<small>Talk to Mike Kneip · Owner, TVC Consulting</small>
-<h2>What’s going on with your IT?</h2>
-<p>Tell me what’s slowing your team down or what you’d like to build. If you’re looking for someone to take care of IT for your whole business, we can start there, too.</p>
-<div class="actions"><a class="button" href="tel:+12069058639">Call Mike · 206-905-8639</a>
-<a href="mailto:michaelk@tvcconsulting.com">michaelk@tvcconsulting.com</a>
-<a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com">Chat in Teams →</a></div>
-<p style="font-size:14px">Existing clients, please use your usual support channel.</p>
-<address class="row"><span>TVC Consulting · 1211 E Denny Way, #135, Seattle, WA 98122</span><span>Main office <a href="tel:+12062855370">206-285-5370</a> · <a href="https://www.linkedin.com/in/michaelkneip/">LinkedIn</a></span></address>
-</div></footer></body></html>
+<footer id="contact" class="tvc-contact">
+  <div class="inside">
+    <small>Mike Kneip · Owner, TVC Consulting</small>
+    <h2>Bring me one IT problem.</h2>
+    <p>Tell me what’s happening and who it affects. We’ll talk through your options and decide what to tackle first. You can book a 30-minute Teams meeting or reach me directly.</p>
+    <div class="contact-links">
+      <a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes with Mike →</a>
+      <a href="tel:+12069058639">Call 206-905-8639</a>
+      <a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20IT%20support%20and%20consulting">michaelk@tvcconsulting.com</a>
+      <a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20talk%20about%20IT%20support%20and%20consulting.">Chat in Teams →</a>
+    </div>
+    <p class="fine">New clients can choose “Continue as guest” in Microsoft Bookings. Existing clients, please use your usual support channel.</p>
+    <address><span>TVC Consulting · 1211 E Denny Way, #135, Seattle, WA 98122</span><span>Main office <a href="tel:+12062855370">206-285-5370</a> · <a href="https://www.linkedin.com/in/michaelkneip/">LinkedIn</a></span></address>
+  </div>
+</footer></body></html>

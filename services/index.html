@@ -134,18 +134,18 @@ header .call{padding:9px 12px}
 .proof a{text-decoration-color:#65e5cd}
 @media(max-width:760px){.reach .wrap{display:block}.reach{padding:46px 0}.reach h2{margin-bottom:22px}}
 </style>
+<link rel="stylesheet" href="/tvc.css">
+<script src="/tvc.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="wrap">
-    <a class="logo" href="/"><b>TVC</b> Consulting</a>
-    <nav aria-label="Main">
-        <a href="/">Home</a>
-        <a href="/services/" aria-current="page">Services</a>
-        <a href="/#work">Recent work</a>
-        <a href="/computer-hardware/">Hardware</a>
-        <a class="call" href="#contact">Talk to Mike →</a>
-    </nav>
+<a href="#main" class="tvc-jump">Skip to content</a>
+<header class="tvc-head">
+  <div class="bar">
+    <a class="word" href="/"><b>TVC</b> Consulting</a>
+    <nav class="wide" aria-label="Main"><a href="/#start">Start here</a><a href="/services/" aria-current="page">Services</a><a href="/freight/">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a></nav>
+    <details><summary>Menu</summary><nav class="menu" aria-label="Mobile"><a href="/">Home</a><a href="/#start">Start here</a><a href="/services/" aria-current="page">Services</a><a href="/freight/">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a><a href="#contact">Talk to Mike</a></nav></details>
+    <a class="chat" href="#contact">Talk to Mike →</a>
+  </div>
 </header>
 <main id="main">
 <section class="hero">
@@ -153,7 +153,7 @@ header .call{padding:9px 12px}
         <small>Pacific Northwest · Microsoft &amp; AI</small>
         <h1>IT services for<br><em>one office or many.</em></h1>
         <p>We can handle day-to-day IT for your whole company. Already have an IT team? Bring us in for a Microsoft 365 security review, an Azure migration or a custom AI agent.</p>
-        <div class="actions"><a class="button" href="#service-list">See services ↓</a><a href="tel:+12069058639">Call Mike directly →</a></div>
+        <div class="actions"><a class="button" href="#service-list">See services ↓</a><a href="/#start">Start with a problem →</a></div>
     </div></div>
     <svg class="sky" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax meet" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -276,6 +276,12 @@ header .call{padding:9px 12px}
             <p>Use Intune to manage updates and encryption, investigate Microsoft Defender alerts and check affected devices and accounts after a suspicious sign-in.</p>
             <h3>Sharing &amp; Copilot readiness</h3>
             <p>Review Teams membership, SharePoint permissions and OneDrive sharing links. Test what pilot users can find with Microsoft 365 Copilot before a wider rollout.</p>
+            <div id="access-scope" class="result">
+                <h3>Start with a Microsoft 365 access review</h3>
+                <p>For one Microsoft 365 environment, we review administrator roles, guest accounts and external sharing on one SharePoint site you choose. We compare access with the people you expect to see.</p>
+                <p><strong>You receive</strong> a list of accounts and links to check, recommended fixes in priority order and a walkthrough with Mike. We agree on scope and cost before starting. You approve changes separately.</p>
+                <a href="/#access-review">Discuss an access review →</a>
+            </div>
             <div class="links">
                 <a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%E2%80%99d%20like%20to%20talk%20about%20Microsoft%20365%20security%20and%20Copilot%20readiness.">Discuss Microsoft 365 security in Teams →</a>
                 <a class="back" href="#service-list">All services ↑</a>
@@ -291,7 +297,7 @@ header .call{padding:9px 12px}
             <p>Investigate slow queries, tune databases and build Power BI reports from sales, inventory or accounting data. Reconcile the figures with your source system.</p>
             <h3 id="qa">Dynamics 365 Business Central</h3>
             <p>Test pricing, invoices, posting and printed documents before an upgrade or a move from Dynamics NAV. Give developers repeatable steps and screenshots when results differ.</p>
-            <p class="result">For a freight business, we documented <strong>25+ test runs</strong> to check customer rates, billing and reports during a Business Central migration.</p>
+            <p class="result">For a freight business, we documented <strong>25+ test runs</strong> to check customer rates, billing and reports during a Business Central migration. <a href="/freight/#checklist">Try the freight checklist →</a></p>
             <div class="links">
                 <a href="/business-central-ai-testing/">See how we test Business Central →</a>
                 <a class="back" href="#service-list">All services ↑</a>
@@ -366,13 +372,18 @@ window.addEventListener('scroll', markSection, {passive:true});
 window.addEventListener('resize', markSection);
 markSection();
 </script>
-<footer id="contact"><div class="wrap">
-<small>Talk to Mike Kneip · Owner, TVC Consulting</small>
-<h2>What do you need help with?</h2>
-<p>Tell me what’s happening and who it affects. We can start with a phone call, help your team remotely or arrange an on-site visit.</p>
-<div class="actions"><a class="button" href="tel:+12069058639">Call Mike · 206-905-8639</a>
-<a href="mailto:michaelk@tvcconsulting.com">michaelk@tvcconsulting.com</a>
-<a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%E2%80%99d%20like%20to%20talk%20about%20IT%20services%20for%20my%20company.">Chat in Teams →</a></div>
-<p style="font-size:14px">Existing clients, please use your usual support channel.</p>
-<address class="row"><span>TVC Consulting · 1211 E Denny Way, #135, Seattle, WA 98122</span><span>Main office <a href="tel:+12062855370">206-285-5370</a> · <a href="https://www.linkedin.com/in/michaelkneip/">LinkedIn</a></span></address>
-</div></footer></body></html>
+<footer id="contact" class="tvc-contact">
+  <div class="inside">
+    <small>Mike Kneip · Owner, TVC Consulting</small>
+    <h2>Bring me one IT problem.</h2>
+    <p>Tell me what’s happening and who it affects. We’ll talk through your options and decide what to tackle first. You can book a 30-minute Teams meeting or reach me directly.</p>
+    <div class="contact-links">
+      <a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes with Mike →</a>
+      <a href="tel:+12069058639">Call 206-905-8639</a>
+      <a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20IT%20services">michaelk@tvcconsulting.com</a>
+      <a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20talk%20about%20IT%20services.">Chat in Teams →</a>
+    </div>
+    <p class="fine">New clients can choose “Continue as guest” in Microsoft Bookings. Existing clients, please use your usual support channel.</p>
+    <address><span>TVC Consulting · 1211 E Denny Way, #135, Seattle, WA 98122</span><span>Main office <a href="tel:+12062855370">206-285-5370</a> · <a href="https://www.linkedin.com/in/michaelkneip/">LinkedIn</a></span></address>
+  </div>
+</footer></body></html>

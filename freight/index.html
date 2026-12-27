@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freight billing in Dynamics NAV and Business Central | TVC Consulting</title>
+<meta name="description" content="Check customer rates, prepaid and collect freight bills, manifests and posted amounts before moving from Dynamics NAV to Business Central. Includes a printable checklist.">
+<link rel="canonical" href="https://tvcconsulting.com/freight/">
+<meta property="og:title" content="Will your new system bill freight correctly? | TVC Consulting">
+<meta property="og:description" content="See how TVC tests freight billing in Microsoft Dynamics 365 Business Central and try a two-shipment checklist before go-live.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tvcconsulting.com/freight/">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09182e;color:white;font:17px/1.6 system-ui,sans-serif;--mint:#65e5cd;--line:#ffffff30}
+.wrap{width:min(1160px,89%);margin:auto}
+a{color:inherit;text-underline-offset:5px}a:hover{color:var(--mint)}
+header,.row,nav,.actions,.proof{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+header,.row,.proof{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+header a,.actions a{text-decoration:none;font-size:15px;font-weight:600}
+.logo{font-size:22px;letter-spacing:-.8px;font-weight:500}
+.logo b{color:var(--mint);font-size:26px;letter-spacing:-1px}
+.call,.button{display:inline-block;border:1px solid #7390a7;padding:9px 18px;border-radius:8px}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.sky{position:absolute;bottom:0;right:max(0px,50% - 850px);width:auto;aspect-ratio:4/3;max-width:60%;height:100%;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+.intro{padding:clamp(56px,6vw,95px) 0;width:55%}
+small{display:block;color:var(--mint);font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:2px}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.045em}
+h1{font-size:clamp(32px,4.35vw,58px);margin:22px 0 26px;font-weight:680}
+em{font-style:normal;color:var(--mint)}
+p{color:#c1d2e5;margin:14px 0}
+.intro p{max-width:485px;font-size:clamp(17px,1.4vw,20px);width:88%}
+.actions{margin-top:32px;gap:20px}
+.button{background:var(--mint);color:#081d30;border:0;padding:14px 23px}
+.button:hover{color:#081d30;background:#9bffea}
+.proof{padding:23px 0;border-top:1px solid var(--line);font-size:15px;font-weight:600}
+.proof span:before{content:'✓';color:var(--mint);margin-right:10px}
+.light{background:#f4f8fb;color:#102643}
+section:not(.hero),footer{padding:78px 0}
+.light small,.light a,.light a:hover{color:#006e68}
+.light p{color:#415671}
+h2{font-size:clamp(34px,3.6vw,52px);margin:15px 0 40px}
+h3{font-size:25px;letter-spacing:-.03em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+article{border-top:1px solid #adbfcd;padding:26px 0 4px}
+article svg{width:36px;height:36px;stroke:#007870;fill:none;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;margin-bottom:16px}
+article a,.more{font-size:15px;font-weight:650}
+.cases{grid-template-columns:1fr 1fr;gap:7%}
+.cases article{border-color:var(--line)}
+.cases a,footer a{color:var(--mint)}
+.stat{font-size:38px;font-weight:650;letter-spacing:-.05em;color:var(--mint)}
+.cases h3{margin:4px 0 18px}
+footer h2{margin-bottom:20px}footer p{max-width:610px}
+address{border-top:1px solid var(--line);margin-top:40px;padding-top:25px;font-size:14px;font-style:normal;color:#c1d2e5}
+@media(min-width:1701px){.sky{mask-image:linear-gradient(90deg,transparent,#000 38%,#000 86%,transparent)}}
+@media(max-width:1000px){.grid:not(.cases){grid-template-columns:1fr 1fr}.sky{width:64%;max-width:64%;right:-6%}.intro p{width:94%}.proof{gap:12px;font-size:14px}}
+@media(max-width:760px){
+header{padding:14px 0;gap:6px}nav{gap:12px}nav a:not(.call){display:none}.call{padding:7px 11px;font-size:13px}
+.logo,.logo b{font-size:19px}
+.intro{padding:38px 0 0;width:100%}.intro p{width:auto}
+h1{font-size:clamp(27px,8.6vw,54px);margin:14px 0 18px}
+.sky{position:relative;display:block;width:100%;max-width:100%;height:auto;right:auto;margin:-5% 0 0;mask-image:linear-gradient(transparent,#000 28%)}
+.actions{margin-top:22px;gap:16px}.button{padding:12px 16px}
+.proof{display:grid;gap:6px;padding:18px 0}
+.grid,.grid:not(.cases){grid-template-columns:1fr;gap:26px}
+section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:11px;letter-spacing:1.5px}
+}
+.reach{background:#e4f3f2;color:#102643;padding:68px 0}
+.reach .wrap{display:grid;grid-template-columns: 1fr 1.35fr;gap:8%;align-items:start}
+.reach h2{margin:16px 0 0;max-width:16ch;text-wrap:balance;font-size:clamp(34px,3.35vw,46px)}
+.reach small{color:#006e68}
+.reach p{color:#243e58;margin:0}
+.reach p+p{margin-top:16px}
+.proof a{text-decoration-color:#65e5cd}
+@media(max-width:760px){.reach .wrap{display:block}.reach{padding:46px 0}.reach h2{margin-bottom:22px}}
+
+.hero h1{max-width:16ch;text-wrap:balance}
+.hero .actions{max-width:92%}
+.intro .actions a:not(.button){text-decoration:underline;text-decoration-color:var(--mint)}
+#testing .grid{gap:48px}
+#testing h2{max-width:26ch;text-wrap:balance}
+#testing a{color:var(--mint)}
+#checklist{background:#f4f8fb;color:#102643}
+#checklist .wrap{max-width:925px}
+#checklist h2{margin-bottom:20px}
+#checklist p{max-width:72ch}
+#checklist small{color:#006e68}
+#checklist button{background:#006e68;color:white;cursor:pointer;font:600 15px system-ui}
+#checklist button:hover{background:#064e49}
+#checklist table{border-collapse:collapse;width:100%;margin:28px 0 18px}
+#checklist th,#checklist td{padding:16px 8px;border-bottom:1px solid #b7c9d6;text-align:center}
+#checklist th:first-child{text-align:left;padding-left:0}
+#checklist tbody th{font-weight:500}
+#checklist thead th{font-size:15px;color:#006e68}
+#checklist td{width:14%}
+#checklist label{display:grid;place-items:center;min-height:36px;cursor:pointer}
+#checklist input{width:21px;height:21px;margin:0;accent-color:#006e68;cursor:pointer}
+#checklist .paper{display:none}
+.reach a{color:#00635b;font-weight:650}
+@media(max-width:760px){
+ #testing .grid{gap:18px}
+ #checklist th,#checklist td{padding:12px 3px;font-size:15px}
+ #checklist thead th{font-size:13px}
+ .hero .actions{max-width:none}
+}
+@page{margin:0.62in;size:auto}
+@media print{
+ html,body,#checklist{background:white!important;color:black!important;font:11pt/1.42 system-ui}
+ body> :not(main),main> :not(#checklist),#checklist .actions{display:none!important}
+ main #checklist{padding:0!important}
+ #checklist .wrap{width:100%;max-width:none}
+ #checklist h2{font-size:23pt;margin:8pt 0 10pt}
+ #checklist .paper{display:block;margin-top:16pt}
+ #checklist p,#checklist small,#checklist thead th{color:black;max-width:none}
+ #checklist thead th,#checklist th,#checklist td{padding:10pt 4pt;font-size:11pt;border-color:#777}
+ #checklist td{width:15%}
+ #checklist label{min-height:0}
+ #checklist input{appearance:none;border:1pt solid black;width:13pt;height:13pt;border-radius:0}
+ #checklist input:checked::after{content:"✓";display:block;color:black;font:12pt/11pt sans-serif}
+ #checklist .line{display:block;height:22pt;border-bottom:1px solid #888}
+ #checklist table{margin:13pt 0}
+}
+</style><link rel="stylesheet" href="/tvc.css">
+<script src="/tvc.js" defer></script>
+</head>
+<body>
+<a href="#main" class="tvc-jump">Skip to content</a>
+<header class="tvc-head">
+  <div class="bar">
+    <a class="word" href="/"><b>TVC</b> Consulting</a>
+    <nav class="wide" aria-label="Main"><a href="/#start">Start here</a><a href="/services/">Services</a><a href="/freight/" aria-current="page">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a></nav>
+    <details><summary>Menu</summary><nav class="menu" aria-label="Mobile"><a href="/">Home</a><a href="/#start">Start here</a><a href="/services/">Services</a><a href="/freight/" aria-current="page">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a><a href="#contact">Talk to Mike</a></nav></details>
+    <a class="chat" href="#contact">Talk to Mike →</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap"><div class="intro">
+<small>Freight &amp; logistics · Microsoft Dynamics</small>
+<h1>Will your new system <em>bill freight correctly?</em></h1>
+<p>A shipment can post successfully and still carry the wrong rate. We help freight teams check customer pricing, bills and manifests before moving from Dynamics NAV to Business Central.</p>
+<div class="actions"><a class="button" href="#contact">Talk to Mike</a><a href="#checklist">Try the billing checklist ↓</a></div>
+</div></div>
+<svg class="sky" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax meet" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+        <stop stop-color="#09182e"/><stop offset=".34" stop-color="#165778"/>
+        <stop offset=".58" stop-color="#77b3be"/><stop offset=".85" stop-color="#ffba8a"/>
+    </linearGradient>
+    <linearGradient id="sound" x2="0" y2="1">
+        <stop stop-color="#77b3bc"/><stop offset=".35" stop-color="#326a8a"/><stop offset="1" stop-color="#09182e"/>
+    </linearGradient>
+    <linearGradient id="rock" x2=".25" y2=".94">
+        <stop stop-color="#416d8b"/><stop offset="1" stop-color="#7ca9b8"/>
+    </linearGradient>
+    <path id="fir" d="M0 0l-5 22 2-1-6 15 5-2-9 19 7-3-11 21 9-4-12 22 17-5v16h6V84l16 6-11-24 9 5L6 48l7 5-9-21 5 4-7-16 3 2Z"/>
+    <g id="trees">
+        <use href="#fir" transform="translate(0 31) scale(.69)"/>
+        <use href="#fir" transform="translate(15 53) scale(.47)"/>
+        <use href="#fir" x="35"/>
+        <use href="#fir" transform="translate(56 40) scale(.6)"/>
+        <use href="#fir" transform="translate(77 17) scale(.83)"/>
+        <use href="#fir" transform="translate(96 48) scale(.52)"/>
+    </g>
+</defs>
+<path fill="url(#dusk)" d="M0 0h800v417H0z"/>
+<circle cx="564" cy="266" r="110" fill="#ffbf8f"/>
+<g fill="#b5edff"><circle cx="360" cy="98" r="2"/><circle cx="507" cy="130" r="1.5"/><circle cx="702" cy="76" r="1"/><circle cx="216" cy="159" r="2"/><path d="M646 108l1 7 7 1-7 1-1 7-1-7-7-1 7-1Z"/></g>
+<path fill="#ffdcbe" opacity=".55" d="M730 234H560l26-6h32l22-4h32zM365 265H169l38-6h46l28-4zM510 195h-98l15-4h53z"/>
+<!-- Cascade ridges -->
+<path fill="url(#rock)" d="M0 344l130-34 59 16 108-41 54-11 37-20 21-5 39-35 24-9 11-8 29 2 12 7 17 1 26 26 39 24 29 2 34 19 47 13 84 36v149H0Z"/>
+<path fill="#355c80" d="M224 326l75-40 52-12 37-20 21-5 39-35 24-9 11-8 29 2-25 40-53 61-55 8-63 60z"/>
+<path fill="#ffe9cf" d="M294 287l57-13 37-20 21-5 39-35 24-9 11-8 29 2 12 7 17 1 26 26 39 24 29 2 34 19 47 13-54-8-45-15-30-5-58-39 26 35-35-28-6 18-11-26-16 32-6 25-9-25 4-20-38 43 13-28-47 35 19-24-54 26 16-15-42 12z"/>
+<path fill="#adcede" d="M294 287l57-13 37-20 21-5 39-35 24-9 11-8 29 2-38 15-41 35 22-24-48 37 11-3-31 18 11-10-38 14zM473 231l-20 23 14-5-29 29 13-28-47 35 21-28 14-6z"/>
+<path fill="#265777" d="M0 308l130-31 68 30 42-8 82 30 36-11 53 10 49-23 41 14 75-38 60 28 39-9 34 5 91-36v160H0z"/>
+<path fill="#237078" d="M0 370l104-34 64 8 134 36 83-21 55-8 77-18 40 11 89-31 40 9 114-15v125H0z"/>
+<path fill="#17465a" d="M0 344l121-23 89 17 98 29 93 10 81-14 69 9 77-12 91-30 81 10v88H0Z"/>
+<path fill="url(#sound)" d="M0 399h800v201H0Z"/>
+<path stroke="#ffce9d" stroke-width="3" d="M510 402h110m-92 6h56m-31 6h47m-74 6h47m-28 6h42m-48 8h31m-19 9h43m-70 8h46m-28 10h44m-29 9h-26m21 14h17m-15 11h28m-44 11h20m-6 16h17"/>
+<path stroke="#a1e9e5" opacity=".55" stroke-width="2" d="M195 455h183m62-18h71m-242 57h49m14-7h111m-95 46h145m-324-18h130m261 4h114m-74 26h165m-43-57h117m-135 14h46m-244 60h112m-293-88h55m118-14h58"/>
+<!-- Forested headlands -->
+<g fill="#13394b">
+    <path d="M0 340l164 10 91 38 64 1 51 18 80 12H0zM800 345l-107 27-62 23-66 6h235z"/>
+    <use href="#trees" transform="translate(250 337) scale(.57)"/><use href="#trees" transform="translate(307 347) scale(.55)"/>
+    <use href="#trees" transform="translate(361 383) scale(.28)"/><use href="#trees" transform="translate(604 369) scale(.31)"/>
+    <use href="#trees" transform="translate(631 340) scale(.57)"/><use href="#trees" transform="translate(690 307) scale(.78)"/>
+</g>
+<g fill="#0b233b">
+    <path d="M0 390L172 353 259 397 312 408 354 434 391 447 405 458H0zM800 384L746 392 678 411 615 429 590 440h210z"/>
+    <use href="#trees" transform="translate(187 257) scale(1.72)"/><use href="#trees" transform="translate(278 370) scale(.75)"/>
+    <use href="#trees" transform="translate(715 258) scale(1.59)"/><use href="#trees" transform="translate(662 337) scale(.92)"/>
+    <use href="#trees" transform="translate(622 388) scale(.46)"/>
+</g>
+<g fill="#081a30">
+    <path d="M0 391L147 385 220 438 262 460 327 487 351 495 363 503H0ZM800 419l-45 15-16 14-68 17h129z"/>
+    <use href="#trees" transform="translate(100 180) scale(2.8)"/><use href="#trees" transform="translate(211 383) scale(1.1)"/>
+    <use href="#fir" transform="translate(787 193) scale(2.58)"/><use href="#fir" transform="translate(742 325) scale(1.31)"/>
+</g>
+<!-- Ferry -->
+<path fill="#b6dde2" d="M408 516l-129 3 114 3 36-2z"/>
+<g transform="translate(388 477) scale(.93)">
+    <path fill="#e4f2f2" d="M0 26h14V13h18V7h10V0h2v7h9v6h44v-6h19v6h14v13h14l-9 8H9Z"/>
+    <path stroke="#112840" stroke-width="5" stroke-dasharray="6 3" d="M18 20h110"/>
+    <path fill="#238177" d="M0 26h144l-6 9H8Z"/>
+    <path fill="#09182e" d="M0 31h144l-12 11H12Z"/>
+</g>
+</svg>
+</section>
+<section id="testing">
+<div class="wrap">
+<small>From NAV to Business Central</small>
+<h2>Start with shipments your team knows well.</h2>
+<div class="grid cases">
+<article>
+<h3>What needs to carry over?</h3>
+<p>We follow a shipment through your current system, from the customer’s rate agreement to the printed bill. Together we identify what your staff checks by hand and which exceptions the new system needs to handle.</p>
+<p>For example, when a shipment changes from prepaid to collect, does the right party get the bill?</p>
+</article>
+<article>
+<h3>25+ documented test runs</h3>
+<p>In one freight migration, we tested customer setup, rates, prepaid and collect bills, manifests and posting in Business Central. We used AI to repeat workflows and check the math.</p>
+<p>When a result differed from the expected amount or layout, screenshots and sample bills helped developers reproduce the problem.</p>
+<a href="/business-central-ai-testing/">See how we test Business Central →</a>
+</article>
+</div>
+</div>
+</section>
+<section id="checklist" class="light" aria-labelledby="check-title">
+<div class="wrap">
+<small>TVC Consulting · Freight billing</small>
+<h2 id="check-title">A two-shipment checklist for go-live</h2>
+<p>Pick one prepaid shipment and one collect shipment. Calculate each expected bill from the agreed rates and any extra charges. Run both shipments in a Business Central test company.</p>
+<div class="paper">Tester ______________________________ &nbsp; Date ______________ &nbsp; Build ______________<br><br>Prepaid shipment ______________________ &nbsp; Expected total ____________________<br><br>Collect shipment ______________________ &nbsp; Expected total ____________________</div>
+<table aria-label="Billing checks for each shipment">
+<thead><tr><th scope="col">Check each result</th><th scope="col">Prepaid</th><th scope="col">Collect</th></tr></thead>
+<tbody>
+<tr><th scope="row">Did the system apply the correct customer rate for the shipment date?</th><td><label><input type="checkbox" aria-label="Customer rate, prepaid shipment"></label></td><td><label><input type="checkbox" aria-label="Customer rate, collect shipment"></label></td></tr>
+<tr><th scope="row">Does the bill go to the right party?</th><td><label><input type="checkbox" aria-label="Bill recipient, prepaid shipment"></label></td><td><label><input type="checkbox" aria-label="Bill recipient, collect shipment"></label></td></tr>
+<tr><th scope="row">Do the shipment details match the manifest?</th><td><label><input type="checkbox" aria-label="Manifest, prepaid shipment"></label></td><td><label><input type="checkbox" aria-label="Manifest, collect shipment"></label></td></tr>
+<tr><th scope="row">Does the posted amount match your independent calculation?</th><td><label><input type="checkbox" aria-label="Posted total, prepaid shipment"></label></td><td><label><input type="checkbox" aria-label="Posted total, collect shipment"></label></td></tr>
+<tr><th scope="row">Does the printed bill show the correct charges and reference numbers?</th><td><label><input type="checkbox" aria-label="Printed bill, prepaid shipment"></label></td><td><label><input type="checkbox" aria-label="Printed bill, collect shipment"></label></td></tr>
+
+</tbody>
+</table>
+<p>Record any differences and save the expected results. After a fix or software update, repeat both shipments and compare the new bills with those same figures.</p>
+<div class="actions"><button type="button" class="button" onclick="window.print()">Print checklist</button></div>
+<div class="paper">Differences to revisit<span class="line"></span><span class="line"></span><span class="line"></span><p>TVC Consulting · tvcconsulting.com/freight/ · 206-905-8639</p></div>
+</div>
+</section>
+<section class="reach"><div class="wrap">
+<div><small>Next steps</small><h2>What does your team still check by hand?</h2></div>
+<div><p>Tell Mike about one rate, bill or report your staff double-checks. We can use it to build a test your team can repeat.</p>
+<div class="actions"><a href="#contact">Talk to Mike →</a><a href="/services/">All services →</a><a href="/#start">Choose another topic →</a></div>
+</div></div></section>
+</main>
+<footer id="contact" class="tvc-contact">
+  <div class="inside">
+    <small>Mike Kneip · Owner, TVC Consulting</small>
+    <h2>Bring me one IT problem.</h2>
+    <p>Tell me what’s happening and who it affects. We’ll talk through your options and decide what to tackle first. You can book a 30-minute Teams meeting or reach me directly.</p>
+    <div class="contact-links">
+      <a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes with Mike →</a>
+      <a href="tel:+12069058639">Call 206-905-8639</a>
+      <a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20freight%20systems">michaelk@tvcconsulting.com</a>
+      <a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20talk%20about%20freight%20systems.">Chat in Teams →</a>
+    </div>
+    <p class="fine">New clients can choose “Continue as guest” in Microsoft Bookings. Existing clients, please use your usual support channel.</p>
+    <address><span>TVC Consulting · 1211 E Denny Way, #135, Seattle, WA 98122</span><span>Main office <a href="tel:+12062855370">206-285-5370</a> · <a href="https://www.linkedin.com/in/michaelkneip/">LinkedIn</a></span></address>
+  </div>
+</footer></body></html>

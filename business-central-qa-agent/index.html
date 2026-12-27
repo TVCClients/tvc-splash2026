@@ -228,16 +228,22 @@
             *, *::before, *::after { transition: none !important; }
         }
     </style>
+<link rel="stylesheet" href="/legacy.css">
+<link rel="stylesheet" href="/tvc.css">
+<script src="/tvc.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="container nav">
-            <a class="brand" href="/">TVC Consulting<small>Practical AI for working systems</small></a>
-            <a class="nav-note" href="/services/">All services</a>
-        </div>
-    </header>
+<a href="#main" class="tvc-jump">Skip to content</a>
+<header class="tvc-head">
+  <div class="bar">
+    <a class="word" href="/"><b>TVC</b> Consulting</a>
+    <nav class="wide" aria-label="Main"><a href="/#start">Start here</a><a href="/services/">Services</a><a href="/freight/">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a></nav>
+    <details><summary>Menu</summary><nav class="menu" aria-label="Mobile"><a href="/">Home</a><a href="/#start">Start here</a><a href="/services/">Services</a><a href="/freight/">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a><a href="#contact">Talk to Mike</a></nav></details>
+    <a class="chat" href="#contact">Talk to Mike →</a>
+  </div>
+</header>
 
-    <main>
+    <main id="main">
         <section class="hero">
             <div class="container">
                 <span class="eyebrow">Business Central QA Agents</span>
@@ -370,16 +376,23 @@
                 <span class="microcopy">For prospective clients and new projects. Existing customers should continue using their established support channel. Teams opens with a draft; nothing is sent until you choose Send.</span>
             </div>
         </section>
-    </main>
+    <section class="freight-more"><div class="container"><h2>Moving freight operations from NAV?</h2><p>Check a prepaid shipment and a collect shipment before go-live.</p><a href="/freight/#checklist">Use the printable freight billing checklist →</a></div></section>
+</main>
 
-    <footer>
-        <div class="container footer-inner">
-            <span>© 2026 TVC Consulting · Pacific Northwest</span>
-            <span>1211 E Denny Way, #135, Seattle, WA 98122</span>
-            <span>Main: <a href="tel:+12062855370">206-285-5370</a> · Mike: <a href="tel:+12069058639">206-905-8639</a></span>
-            <span><a href="https://www.linkedin.com/in/michaelkneip/" target="_blank" rel="noopener noreferrer">LinkedIn: Michael Kneip</a></span>
-            <span>25+ years of hands-on technology consulting</span>
-        </div>
-    </footer>
+    <footer id="contact" class="tvc-contact">
+  <div class="inside">
+    <small>Mike Kneip · Owner, TVC Consulting</small>
+    <h2>Bring me one IT problem.</h2>
+    <p>Tell me what’s happening and who it affects. We’ll talk through your options and decide what to tackle first. You can book a 30-minute Teams meeting or reach me directly.</p>
+    <div class="contact-links">
+      <a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes with Mike →</a>
+      <a href="tel:+12069058639">Call 206-905-8639</a>
+      <a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Business%20Central%20QA%20agents">michaelk@tvcconsulting.com</a>
+      <a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20talk%20about%20Business%20Central%20QA%20agents.">Chat in Teams →</a>
+    </div>
+    <p class="fine">New clients can choose “Continue as guest” in Microsoft Bookings. Existing clients, please use your usual support channel.</p>
+    <address><span>TVC Consulting · 1211 E Denny Way, #135, Seattle, WA 98122</span><span>Main office <a href="tel:+12062855370">206-285-5370</a> · <a href="https://www.linkedin.com/in/michaelkneip/">LinkedIn</a></span></address>
+  </div>
+</footer>
 </body>
 </html>
