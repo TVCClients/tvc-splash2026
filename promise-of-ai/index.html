@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Promise of AI | Practical AI Consulting | TVC Consulting</title>
+<meta name="description" content="Estimate the hours your team could get back from repetitive work. See how TVC tests AI projects for accuracy, time savings and cost before expanding them.">
+<link rel="canonical" href="https://tvcconsulting.com/promise-of-ai/">
+<meta property="og:title" content="The Promise of AI | TVC Consulting">
+<meta property="og:description" content="Give your best people time to grow your business. Try the weekly time calculator and bring Mike one task to review.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tvcconsulting.com/promise-of-ai/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#09182e;color:#fff;font:17px/1.6 system-ui,sans-serif}
+.wrap{width:min(1160px,89%);margin:auto}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.1;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(42px,5.2vw,74px);font-weight:680;margin:18px 0 24px}
+h1 span{color:#65e5cd}
+h2{font-size:clamp(32px,3.4vw,48px);margin:12px 0 22px}
+h3{font-size:22px;letter-spacing:-.03em}
+main a{color:#65e5cd;text-underline-offset:4px;font-size:16px;font-weight:650}
+main a:hover{text-decoration-thickness:2px}
+main :focus-visible{outline:3px solid currentColor;outline-offset:4px}
+main small{display:block;font-size:12px;letter-spacing:1.8px;font-weight:750;text-transform:uppercase;color:#65e5cd}
+main p{max-width:62ch;color:#c1d2e5}
+main p+p{margin-top:16px}
+section{padding:clamp(56px,6vw,84px) 0}
+.split{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:7%}
+.split>*{min-width:0}
+.hero .intro p{font-size:clamp(18px,1.4vw,20px);max-width:48ch}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px 22px;margin-top:28px}
+.actions .primary{display:inline-block;background:#65e5cd;color:#09182e;border-radius:8px;font-size:15px;padding:14px 20px;text-decoration:none}
+.actions .primary:hover{background:#9bffea}
+.calculator{border-radius:16px;background:#f4f8fb;color:#102643;overflow:hidden}
+.sheet{padding:clamp(22px,2.3vw,34px)}
+.sheet h2{font-size:clamp(25px,2.1vw,32px);margin:0 0 8px;letter-spacing:-.035em}
+.sheet p{color:#415671;font-size:15px;margin-bottom:20px}
+.sheet .field{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:11px 0;border-top:1px solid #d3dfe6}
+label{font-weight:600;line-height:1.35;font-size:16px}
+label span{display:block;font-size:14px;color:#415671;font-weight:400;margin-top:4px}
+input{font:600 17px/1.4 system-ui;color:#102643;background:white;border:1px solid #8fa8b8;border-radius:6px;padding:9px 8px;width:96px;text-align:center;flex:none}
+input:focus-visible,button:focus-visible{outline-color:#006e68}
+input[aria-invalid="true"]{border-color:#b43b21}
+.result{background:#e0f4ef;padding:22px clamp(22px,2.3vw,34px) 26px;border-top:1px solid #beded6}
+.tally{display:flex;align-items:baseline;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
+output{font-size:clamp(20px,1.8vw,25px);font-weight:700;letter-spacing:-.035em;color:#005b54;line-height:1.2}
+.result button{border:0;background:none;font:600 14px system-ui;color:#005b54;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+.compare{display:grid;grid-template-columns:auto minmax(20px,1fr) auto;gap:8px 12px;align-items:center;margin:16px 0 4px;font-size:14px;font-weight:550}
+.compare strong{text-align:right;font-variant-numeric:tabular-nums}
+.track{height:9px;background:#c4e3df;border-radius:4px;overflow:hidden}
+.track i{display:block;height:100%;background:#49637c;border-radius:4px}
+#after-bar{background:#007a70}
+.result .note{font-size:14px;color:#35566a;margin-top:14px;line-height:1.45}
+[hidden]{display:none!important}
+.paper{background:#f4f8fb;color:#102643}
+.paper p{color:#334f68}
+.paper a,.paper small{color:#006e68}
+.examples{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-top:40px}
+article{border-top:1px solid #afc2cf;padding-top:24px}
+article svg{display:block;stroke:#00776e;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;fill:none;width:32px;height:32px;margin-bottom:18px}
+article p{font-size:16px;margin:12px 0 14px}
+.story{background:#e4f3f2}
+.story .split{align-items:start}
+.story h2{max-width:20ch}
+.story p{max-width:55ch}
+.story h3{font-size:20px;margin-bottom:8px}
+.story .step+.step{border-top:1px solid #adcfc9;padding-top:20px;margin-top:20px}
+@media(max-width:950px){
+ .split{gap:4%}
+ .hero .split{grid-template-columns:.9fr 1.1fr}
+ .sheet .field{gap:8px}
+ .sheet input{width:82px}
+ .examples{gap:24px}
+}
+@media(max-width:800px){
+ .split,.hero .split,.examples{grid-template-columns:1fr;gap:32px}
+ .wrap{max-width:610px}
+ section{padding:45px 0}
+ h1{font-size:clamp(37px,9vw,54px)}
+ h1 span{display:block}
+ .story h2{max-width:25ch}
+ .actions{gap:16px;margin-top:22px}
+ .sheet{padding-bottom:15px}
+ main small{font-size:11px}
+ .examples{margin-top:26px}
+}
+@media(max-width:410px){
+ .sheet,.result{padding:18px}
+ .sheet input{width:75px}
+ label{font-size:15px}
+ .sheet .field{gap:12px}
+ .compare{font-size:13px;gap:10px 8px}
+}
+</style>
+<link rel="stylesheet" href="/tvc.css">
+<script src="/tvc.js" defer></script>
+</head>
+<body>
+<a href="#main" class="tvc-jump">Skip to content</a>
+<header class="tvc-head">
+  <div class="bar">
+    <a class="word" href="/"><b>TVC</b> Consulting</a>
+    <nav class="wide" aria-label="Main"><a href="/#start">Start here</a><a href="/services/">Services</a><a href="/freight/">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a></nav>
+    <details><summary>Menu</summary><nav class="menu" aria-label="Mobile"><a href="/">Home</a><a href="/#start">Start here</a><a href="/services/">Services</a><a href="/freight/">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a><a href="#contact">Talk to Mike</a></nav></details>
+    <a class="chat" href="#contact">Talk to Mike →</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap split">
+      <div class="intro">
+        <small>The Promise of AI</small>
+        <h1 id="headline">Give your best people time to <span>grow your business.</span></h1>
+        <p>Your estimator knows which jobs are worth bidding on. Why spend the morning hunting through email for the latest plans?</p>
+        <p>AI can sort bid requests, pull out deadlines and flag revisions at low cost. Your estimator checks what changed, prices the work and gets the next bid out the door.</p>
+        <div class="actions">
+          <a class="primary" href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20AI%20project&amp;body=Hi%20Mike%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20talk%20about%20an%20AI%20project.%20The%20task%20we%20spend%20too%20much%20time%20on%20is%20">Talk to Mike about your AI project →</a>
+          <a href="#approach">How we start ↓</a>
+        </div>
+      </div>
+      <aside class="calculator" id="estimate" aria-labelledby="estimate-title">
+        <div class="sheet">
+          <h2 id="estimate-title">How much time could you get back?</h2>
+          <p id="instructions">Example workload for one repetitive task. Enable JavaScript to try your own numbers.</p>
+          <div class="field">
+            <label for="volume">Tasks per week<span>Across the whole team</span></label>
+            <input type="number" id="volume" min="0" max="1000000" step="1" inputmode="numeric" value="24" required disabled>
+          </div>
+          <div class="field">
+            <label for="before">Minutes per task today</label>
+            <input type="number" id="before" min="0" max="100000" step="any" inputmode="decimal" value="25" required disabled>
+          </div>
+          <div class="field">
+            <label for="after">Minutes per task with AI<span>Include review and corrections</span></label>
+            <input type="number" id="after" min="0" max="100000" step="any" inputmode="decimal" value="10" required disabled>
+          </div>
+        </div>
+        <div class="result">
+          <div class="tally">
+            <output for="volume before after" id="answer" aria-live="polite">6 hours back per week</output>
+            <button type="button" id="reset" hidden>Reset example</button>
+          </div>
+          <div class="compare" id="bars">
+            <span>Today</span><div class="track" aria-hidden="true"><i id="before-bar" style="width:100%"></i></div><strong id="before-total">10 hr</strong>
+            <span>With AI</span><div class="track" aria-hidden="true"><i id="after-bar" style="width:40%"></i></div><strong id="after-total">4 hr</strong>
+          </div>
+          <p class="note">This estimates staff time only. A pilot should also measure accuracy, setup costs and ongoing expenses.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+  <section class="paper" aria-labelledby="examples">
+    <div class="wrap">
+      <small>Where AI can help</small>
+      <h2 id="examples">What would your team do with that time?</h2>
+      <div class="examples">
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 6l8 6 8-6M4 17l5-5m11 5-5-5"/></svg>
+          <h3>Get quotes out sooner</h3>
+          <p>AI can read a request, gather the part numbers and quantities, and flag missing details. A salesperson can call the buyer about the order while it’s still fresh.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-4-2-3 2-3-2-4 2ZM9 8h6m-6 5 2 2 4-4"/></svg>
+          <h3>Resolve billing issues</h3>
+          <p>AI can compare invoices with purchase orders and surface price differences. Your staff can spend their time resolving discrepancies with vendors before approving payment.</p>
+          <a href="/services/#automation">Explore workflow automation →</a>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H4zM8 20h8m-4-4v4M8 10l3 3 5-6"/></svg>
+          <h3>Test more customer rates</h3>
+          <p>During a freight company’s move to Business Central, TVC used AI to repeat billing tests and check the math. We documented 25+ test runs so the team could investigate errors before go-live.</p>
+          <a href="/freight/#checklist">Try the freight billing checklist →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="story paper" id="approach" aria-labelledby="approach-title">
+    <div class="wrap split">
+      <div>
+        <small>How TVC runs an AI pilot</small>
+        <h2 id="approach-title">What can go wrong after the demo?</h2>
+        <p>An inexperienced consultant can promise savings based on a few easy examples. Then every exception needs a workaround, the scope grows and your staff spends as much time checking the output as they used to spend doing the job.</p>
+        <p>TVC brings years of real-world AI implementation experience to these decisions. We work with the people who do the job to find out whether a project is worth expanding.</p>
+      </div>
+      <div>
+        <div class="step"><h3>Agree on one task</h3><p>Choose a starting point and a finish line. For a bid request, that might mean capturing the deadline and identifying the latest plans. Pricing the job stays with the estimator.</p></div>
+        <div class="step"><h3>Test the difficult cases</h3><p>Try real examples, including missing attachments, conflicting dates and last-minute changes. Decide which exceptions must go to a person.</p></div>
+        <div class="step"><h3>Check the economics</h3><p>Measure staff time and error rates before and after the pilot. Count the cost of setup, software, review and maintenance. If the numbers don’t work, stop before spending more.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+(() => {
+  const byId = id => document.getElementById(id);
+  const fields = ['volume', 'before', 'after'].map(byId);
+  const result = byId('answer');
+  const reset = byId('reset');
+  const bars = byId('bars');
+  const number = new Intl.NumberFormat('en-US', {maximumFractionDigits: 1});
+
+  function time(minutes, short = false) {
+    const hours = Math.floor(minutes / 60);
+    const remainder = Math.round((minutes % 60) * 10) / 10;
+    if (minutes > 0 && minutes < 0.05) return short ? '<0.1 min' : 'Under 0.1 minutes';
+    const part = (n, unit, abbr) => number.format(n) + ' ' + (short ? abbr : unit + (n === 1 ? '' : 's'));
+    if (remainder === 60) return part(hours + 1, 'hour', 'hr');
+    if (!hours) return part(remainder, 'minute', 'min');
+    if (!remainder) return part(hours, 'hour', 'hr');
+    return part(hours, 'hour', 'hr') + ' ' + part(remainder, 'minute', 'min');
+  }
+
+  function calculate() {
+    let warning = '';
+    for (const field of fields) {
+      const ok = field.validity.valid && Number.isFinite(field.valueAsNumber);
+      field.setAttribute('aria-invalid', String(!ok));
+      if (!ok && !warning) {
+        warning = field === fields[0]
+          ? 'Enter a whole number of tasks from 0 to 1,000,000.'
+          : 'Enter times from 0 to 100,000 minutes.';
+      }
+    }
+    bars.hidden = Boolean(warning);
+    if (warning) {
+      result.textContent = warning;
+      return;
+    }
+    const [tasks, before, after] = fields.map(field => field.valueAsNumber);
+    const saved = tasks * (before - after);
+    result.textContent = saved === 0 ? 'No change in weekly hours' :
+      time(Math.abs(saved)) + (saved > 0 ? ' back per week' : ' more work per week');
+    const largest = Math.max(before, after);
+    for (const [key, minutes] of [['before',before],['after',after]]) {
+      byId(key + '-total').textContent = time(tasks * minutes, true);
+      byId(key + '-bar').style.width = (tasks && largest ? 100 * minutes / largest : 0) + '%';
+    }
+  }
+
+  for (const field of fields) {
+    field.addEventListener('input', calculate);
+    field.disabled = false;
+  }
+  byId('instructions').textContent = 'Replace these example numbers with your own estimates for one recurring task.';
+  reset.hidden = false;
+  reset.addEventListener('click', () => {
+    for (const field of fields) field.value = field.defaultValue;
+    calculate();
+  });
+  calculate();
+})();
+</script>
+<footer id="contact" class="tvc-contact">
+  <div class="inside">
+    <small>Mike Kneip · Owner, TVC Consulting</small>
+    <h2>Talk to me about your AI project.</h2>
+    <p>Tell me what your team does over and over, how long it takes and what you’d do with the time you get back. We’ll talk through what to test first.</p>
+    <div class="contact-links">
+      <a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes with Mike →</a>
+      <a href="tel:+12069058639">Call 206-905-8639</a>
+      <a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20AI%20project&amp;body=Hi%20Mike%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20talk%20about%20an%20AI%20project.%20The%20task%20we%20spend%20too%20much%20time%20on%20is%20">michaelk@tvcconsulting.com</a>
+      <a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20talk%20about%20an%20AI%20project.">Chat in Teams →</a>
+    </div>
+    <p class="fine">New clients can choose “Continue as guest” in Microsoft Bookings. Existing clients, please use your usual support channel.</p>
+    <address><span>TVC Consulting · 1211 E Denny Way, #135, Seattle, WA 98122</span><span>Main office <a href="tel:+12062855370">206-285-5370</a> · <a href="https://www.linkedin.com/in/michaelkneip/">LinkedIn</a></span></address>
+  </div>
+</footer></body></html>
