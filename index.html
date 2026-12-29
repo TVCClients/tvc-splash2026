@@ -101,17 +101,26 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
   #promise-of-ai .wrap{display:block}
   #promise-of-ai h2{max-width:24ch;margin-bottom:20px}
 }
+.start-nav,.topic-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+.start-nav small span{padding:0 3px;color:#557684}
+.start-nav a,.topic-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:650;text-underline-offset:4px}
+.start-nav a{color:#006e68}
+.start-nav a:hover{color:#004640}
+.intro .callback{text-decoration:underline;text-decoration-color:#65e5cd}
+.topic-nav{display:none}
+@media(max-width:840px){.topic-nav{display:flex;margin-top:12px}}
+@media(max-width:380px){.start-nav small{font-size:11px;letter-spacing:1.1px}.start-nav a,.topic-nav a{font-size:14px}}
 </style><link rel="stylesheet" href="/tvc.css">
 <script src="/tvc.js" defer></script>
 </head>
 <body>
 <a href="#main" class="tvc-jump">Skip to content</a>
-<header class="tvc-head">
+<header id="top" class="tvc-head">
   <div class="bar">
     <a class="word" href="/"><b>TVC</b> Consulting</a>
-    <nav class="wide" aria-label="Main"><a href="/#start">Start here</a><a href="/services/">Services</a><a href="/freight/">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a></nav>
-    <details><summary>Menu</summary><nav class="menu" aria-label="Mobile"><a href="/" aria-current="page">Home</a><a href="/#start">Start here</a><a href="/services/">Services</a><a href="/freight/">Freight</a><a href="/computer-hardware/">Hardware</a><a href="/#work">Recent work</a><a href="#contact">Talk to Mike</a></nav></details>
-    <a class="chat" href="#contact">Talk to Mike →</a>
+    <nav class="wide" aria-label="Main"><a href="#start">Start here</a><a href="/services/">Services</a><a href="/computer-hardware/">Hardware</a><a href="#work">Recent work</a></nav>
+    <details><summary>Menu</summary><nav class="menu" aria-label="Mobile"><a href="/" aria-current="page">Home</a><a href="#start">Start here</a><a href="/services/">Services</a><a href="/computer-hardware/">Hardware</a><a href="#work">Recent work</a><a href="#contact">Book a call</a></nav></details>
+    <a class="chat" href="#contact">Book a call →</a>
   </div>
 </header>
 <main id="main">
@@ -119,8 +128,8 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
 <div class="wrap"><div class="intro">
 <small>Pacific Northwest IT consulting</small>
 <h1>Everyday IT support.<br>Deep Microsoft<br>expertise.<br><em>Practical AI.</em></h1>
-<p>Call us when email stops working. Bring us in when you need to move servers to Azure or <a href="#promise-of-ai">put AI to work</a>. <a href="#start">Choose a starting point</a> and talk it through with Mike Kneip.</p>
-<div class="actions"><a class="button slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes →</a><a href="tel:+12069058639">Call Mike directly</a></div>
+<p>We fix email problems, move servers to Azure and help your team <a href="#promise-of-ai">put AI to work</a>. <a href="#start">Choose a starting point</a> or schedule a conversation with Mike Kneip.</p>
+<div class="actions"><a class="button slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes →</a><a class="callback" href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Callback%20request&amp;body=Hi%20Mike%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20request%20a%20callback.%0D%0A%0D%0AName%20and%20company%3A%20%0D%0APhone%20number%3A%20%0D%0ABest%20time%20and%20time%20zone%3A%20%0D%0AWhat%20I%20need%20help%20with%3A%20">Request a callback →</a></div>
 </div></div>
 <svg class="sky" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax meet" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -186,10 +195,10 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
     <path fill="#09182e" d="M0 31h144l-12 11H12Z"/>
 </g>
 </svg></section>
-<div class="wrap proof"><span>25+ years in technology</span><span><a href="#meet-mike">Work directly with owner Mike Kneip ↓</a></span><span><a href="#locations">Bellevue, Seattle &amp; beyond ↓</a></span></div>
+<div class="wrap proof"><span>25+ years in technology</span><span><a href="#meet-mike">Meet owner Mike Kneip ↓</a></span><span><a href="#locations">Bellevue, Seattle &amp; beyond ↓</a></span></div>
 <section id="start" aria-labelledby="start-title">
 <div class="wrap">
-<small>Talk directly with the owner</small>
+<div class="start-nav"><small>Home <span aria-hidden="true">/</span> Start here</small><a href="#top">Back to top ↑</a></div>
 <h2 id="start-title">Where should we start?</h2>
 <div class="routes">
   <div class="topics"><a href="#second-opinion" aria-controls="second-opinion"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v6q0 4-8 4M3 12h4v6H3zM17 12h4v6h-4z"/></svg><span>We’re unhappy with our IT support.</span></a>
@@ -211,7 +220,7 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
       <div class="how"><a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20IT%20support%20%E2%80%A2%2020-minute%20call&amp;body=Hi%20Mike%2C%0D%0A%0D%0ACould%20we%20set%20up%20a%2020-minute%20call%20to%20discuss%20a%20second%20opinion%20on%20our%20IT%20support%3F%20Please%20let%20me%20know%20what%20works%20for%20you." class="draft">Open email draft →</a><button class="copy" type="button" hidden>Copy request</button></div>
       <div class="status" role="status"></div>
     </details>
-    <a class="shortcut" href="#start">All five topics ↑</a>
+    <div class="topic-nav"><a href="#start">All five topics ↑</a><a href="#top">Back to top ↑</a></div>
 </div>
 <div class="response" id="access-review" tabindex="-1">
     <small>Talk it through with Mike</small>
@@ -226,7 +235,7 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
       <div class="how"><a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Access%20review%20%E2%80%A2%2020-minute%20call&amp;body=Hi%20Mike%2C%0D%0A%0D%0ACould%20we%20set%20up%20a%2020-minute%20call%20to%20discuss%20a%20Microsoft%20365%20access%20review%3F%20Please%20let%20me%20know%20what%20works%20for%20you." class="draft">Open email draft →</a><button class="copy" type="button" hidden>Copy request</button></div>
       <div class="status" role="status"></div>
     </details>
-    <a class="shortcut" href="#start">All five topics ↑</a>
+    <div class="topic-nav"><a href="#start">All five topics ↑</a><a href="#top">Back to top ↑</a></div>
 </div>
 <div class="response" id="cost-review" tabindex="-1">
     <small>Talk it through with Mike</small>
@@ -241,7 +250,7 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
       <div class="how"><a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Cost%20review%20%E2%80%A2%2020-minute%20call&amp;body=Hi%20Mike%2C%0D%0A%0D%0ACould%20we%20set%20up%20a%2020-minute%20call%20to%20discuss%20our%20Microsoft%20licenses%20or%20Azure%20costs%3F%20Please%20let%20me%20know%20what%20works%20for%20you." class="draft">Open email draft →</a><button class="copy" type="button" hidden>Copy request</button></div>
       <div class="status" role="status"></div>
     </details>
-    <a class="shortcut" href="#start">All five topics ↑</a>
+    <div class="topic-nav"><a href="#start">All five topics ↑</a><a href="#top">Back to top ↑</a></div>
 </div>
 <div class="response" id="ai-project" tabindex="-1">
     <small>Talk it through with Mike</small>
@@ -256,7 +265,7 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
       <div class="how"><a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20AI%20project%20%E2%80%A2%2020-minute%20call&amp;body=Hi%20Mike%2C%0D%0A%0D%0ACould%20we%20set%20up%20a%2020-minute%20call%20to%20discuss%20a%20possible%20AI%20workflow%3F%20Please%20let%20me%20know%20what%20works%20for%20you." class="draft">Open email draft →</a><button class="copy" type="button" hidden>Copy request</button></div>
       <div class="status" role="status"></div>
     </details>
-    <a class="shortcut" href="#start">All five topics ↑</a>
+    <div class="topic-nav"><a href="#start">All five topics ↑</a><a href="#top">Back to top ↑</a></div>
 </div>
 <div class="response" id="modernize" tabindex="-1">
     <small>Talk it through with Mike</small>
@@ -271,7 +280,7 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
       <div class="how"><a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Modernization%20%E2%80%A2%2020-minute%20call&amp;body=Hi%20Mike%2C%0D%0A%0D%0ACould%20we%20set%20up%20a%2020-minute%20call%20to%20discuss%20our%20business%20application%3F%20Please%20let%20me%20know%20what%20works%20for%20you." class="draft">Open email draft →</a><button class="copy" type="button" hidden>Copy request</button></div>
       <div class="status" role="status"></div>
     </details>
-    <a class="shortcut" href="#start">All five topics ↑</a>
+    <div class="topic-nav"><a href="#start">All five topics ↑</a><a href="#top">Back to top ↑</a></div>
 </div>
 </div>
 </div>
@@ -288,7 +297,7 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
       <p>An inexperienced consultant can promise big savings after a demo. Then the scope grows and so does the bill. Years of implementing AI for businesses have taught us to start small. We test one task with your staff and weigh the time saved against the full cost.</p>
       <div class="actions">
         <a class="button" href="/promise-of-ai/">Estimate time saved →</a>
-        <a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20AI%20project&amp;body=Hi%20Mike%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20talk%20about%20an%20AI%20project.%20The%20task%20we%20spend%20too%20much%20time%20on%20is%20">Talk to Mike about your project →</a>
+        <a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Callback%20request%20%E2%80%A2%20an%20AI%20project&amp;body=Hi%20Mike%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20request%20a%20callback%20about%20an%20AI%20project.%0D%0A%0D%0AName%20and%20company%3A%20%0D%0APhone%20number%3A%20%0D%0ABest%20time%20and%20time%20zone%3A%20%0D%0AWhat%20I%20need%20help%20with%3A%20">Request a callback about AI →</a>
       </div>
     </div>
   </div>
@@ -330,8 +339,8 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
 <p>We retired unused Azure resources and moved older backups to lower-cost storage. We estimated those changes would reduce the client’s bill by about $800 a month.</p>
 <a href="/services/#azure">Azure cost reviews →</a></article>
 <article><div class="stat">25+ test runs</div><h3>Business Central migration</h3>
-<p>Would the new system charge the right freight rate for each customer? We used AI to repeat billing workflows, check the math and give developers screenshots and sample bills so they could reproduce errors.</p>
-<a href="/freight/">See the freight billing checklist →</a></article>
+<p>Would the new system charge each customer the right rate? We used AI to repeat billing workflows, check the math and give developers screenshots and sample bills so they could reproduce errors.</p>
+<a href="/services/#qa">See the customer example →</a></article>
 </div></div></section>
 <section id="meet-mike" aria-labelledby="mike-title">
   <div class="wrap">
@@ -345,7 +354,7 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
       <p>I’m Mike Kneip, owner of TVC Consulting. For more than 25 years, I’ve helped small and midsize businesses keep their technology running and decide what’s worth upgrading.</p>
       <p>When someone asks how AI could help their business, I ask them to show me a task they do by hand every week. A report that takes all Friday afternoon is a great place to start.</p>
       <p>What’s one thing your team wishes worked better?</p>
-      <a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Meet%20Mike">Email me directly →</a>
+      <a href="#contact">Schedule a conversation →</a>
     </div>
   </div>
 </section>
@@ -366,15 +375,13 @@ section:not(.hero),footer{padding:46px 0}h2{margin-bottom:28px}small{font-size:1
 <footer id="contact" class="tvc-contact">
   <div class="inside">
     <small>Mike Kneip · Owner, TVC Consulting</small>
-    <h2>Bring me one IT problem.</h2>
-    <p>Tell me what’s happening and who it affects. We’ll talk through your options and decide what to tackle first. You can book a 30-minute Teams meeting or reach me directly.</p>
+    <h2>Schedule a conversation with Mike.</h2>
+    <p>Book a Teams meeting or request a callback by email. Tell us what’s happening and who it affects so we can discuss your options.</p>
     <div class="contact-links">
       <a class="slot" href="https://outlook.office.com/bookwithme/user/b5bd5e8afe2f41df9d04c57734b5fe71@tvcconsulting.com?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Book 30 minutes with Mike →</a>
-      <a href="tel:+12069058639">Call 206-905-8639</a>
-      <a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20IT%20support%20and%20consulting">michaelk@tvcconsulting.com</a>
-      <a href="https://teams.microsoft.com/l/chat/0/0?users=michaelk%40tvcconsulting.com&amp;message=Hi%20Mike%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20talk%20about%20IT%20support%20and%20consulting.">Chat in Teams →</a>
+      <a href="mailto:michaelk@tvcconsulting.com?subject=TVC%20website%20%E2%80%A2%20Callback%20request&amp;body=Hi%20Mike%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20request%20a%20callback.%0D%0A%0D%0AName%20and%20company%3A%20%0D%0APhone%20number%3A%20%0D%0ABest%20time%20and%20time%20zone%3A%20%0D%0AWhat%20I%20need%20help%20with%3A%20">Request a callback by email →</a>
     </div>
     <p class="fine">New clients can choose “Continue as guest” in Microsoft Bookings. Existing clients, please use your usual support channel.</p>
-    <address><span>TVC Consulting · 1211 E Denny Way, #135, Seattle, WA 98122</span><span>Main office <a href="tel:+12062855370">206-285-5370</a> · <a href="https://www.linkedin.com/in/michaelkneip/">LinkedIn</a></span></address>
+    <address><span>TVC Consulting · 1211 E Denny Way, #135, Seattle, WA 98122</span><span><a href="https://www.linkedin.com/in/michaelkneip/">LinkedIn</a> · <a href="#top">Back to top ↑</a></span></address>
   </div>
 </footer></body></html>
